@@ -1,57 +1,45 @@
 ---
 title: "Week 10 Worklog"
-date: 2024-01-01
-weight: 2
+date: 2026-12-07
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 10 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Review the electricity data pipeline and identify the remaining implementation tasks.
+- Review the proposed AWS architecture and deployment plan.
+- Prepare a testing checklist for the cloud version.
+- Update the project documentation and workshop outline.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | Review the data collection, quality validation, and analysis steps. Summarize the existing local test results and remaining tasks. | 07/12/2026 | 07/12/2026 | Project source code and test reports |
+| 3 | Review the proposed roles of Amazon S3, AWS Lambda, and AWS SAM in the cloud version of the pipeline. | 08/12/2026 | 08/12/2026 | Project proposal and architecture diagram |
+| 4 | Review the approach for storing the EIA API key, configuring scheduled execution, and recording execution logs. | 09/12/2026 | 09/12/2026 | Project architecture and deployment plan |
+| 5 | Prepare a testing checklist covering successful execution, missing data, duplicate records, API errors, and reruns. | 10/12/2026 | 10/12/2026 | Existing data quality checks and local test results |
+| 6 | Review the proposal and workshop outline. List the sections that need implementation results, screenshots, and updated instructions. | 11/12/2026 | 11/12/2026 | Internship report and workshop documentation |
 
 ### Week 10 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+- Consolidated the existing local pipeline results, including:
+  - Collection of electricity data from EIA Open Data API.
+  - Validation of required fields, duplicate records, and hourly completeness.
+  - Comparison of actual demand with day-ahead forecasts.
+  - Execution of the pipeline using a configuration file.
 
-* Successfully created and configured an AWS Free Tier account.
+- Identified the remaining tasks for the AWS version:
+  - Confirm AWS CLI access and required permissions.
+  - Prepare the processing code for AWS Lambda.
+  - Define and deploy cloud resources using AWS SAM.
+  - Configure scheduled execution and monitoring.
+  - Prepare data for querying with Amazon Athena.
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+- Prepared a testing checklist for normal execution and common failure cases.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+- Identified the workshop sections that still contain sample content and need to be replaced with instructions for the electricity data pipeline.
 
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Separated completed local work from planned AWS work to keep the report consistent with the actual project progress.

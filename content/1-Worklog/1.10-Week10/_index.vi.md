@@ -1,59 +1,45 @@
 ---
 title: "Worklog Tuần 10"
-date: 2024-01-01
-weight: 2
+date: 2026-12-07
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 10:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Rà soát pipeline dữ liệu điện năng và xác định các công việc còn lại.
+- Kiểm tra kiến trúc AWS dự kiến và kế hoạch triển khai.
+- Chuẩn bị danh sách các trường hợp kiểm thử trên AWS.
+- Cập nhật tài liệu dự án và nội dung workshop.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | Rà soát các bước thu thập, kiểm tra chất lượng và phân tích dữ liệu. Tổng hợp kết quả kiểm thử trên máy và các công việc còn lại. | 07/12/2026 | 07/12/2026 | Mã nguồn dự án và báo cáo kiểm thử |
+| 3 | Rà soát vai trò của Amazon S3, AWS Lambda và AWS SAM trong phương án triển khai pipeline trên AWS. | 08/12/2026 | 08/12/2026 | Bản đề xuất và sơ đồ kiến trúc dự án |
+| 4 | Rà soát phương án lưu trữ EIA API key, thiết lập lịch chạy tự động và ghi nhật ký thực thi. | 09/12/2026 | 09/12/2026 | Kiến trúc và kế hoạch triển khai dự án |
+| 5 | Chuẩn bị danh sách kiểm thử cho các trường hợp chạy thành công, thiếu dữ liệu, trùng bản ghi, lỗi API và chạy lại pipeline. | 10/12/2026 | 10/12/2026 | Các bước kiểm tra chất lượng và kết quả kiểm thử trên máy |
+| 6 | Rà soát bản đề xuất và nội dung workshop. Liệt kê các mục cần bổ sung kết quả thực hiện, ảnh minh họa và hướng dẫn chi tiết. | 11/12/2026 | 11/12/2026 | Báo cáo thực tập và tài liệu workshop |
 
-### Kết quả đạt được tuần 10:
+### Kết quả đạt được trong tuần 10:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+- Tổng hợp các kết quả đã có của pipeline chạy trên máy:
+  - Thu thập dữ liệu điện năng từ EIA Open Data API.
+  - Kiểm tra trường bắt buộc, bản ghi trùng và tính đầy đủ của dữ liệu theo giờ.
+  - So sánh nhu cầu điện thực tế với dự báo ngày hôm trước.
+  - Chạy pipeline bằng file cấu hình.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
+- Xác định các công việc còn lại để triển khai trên AWS:
+  - Xác nhận khả năng truy cập và quyền sử dụng AWS CLI.
+  - Chuẩn bị mã xử lý để chạy trên AWS Lambda.
+  - Khai báo và triển khai tài nguyên bằng AWS SAM.
+  - Thiết lập lịch chạy tự động và giám sát.
+  - Chuẩn bị dữ liệu phục vụ truy vấn bằng Amazon Athena.
 
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
+- Chuẩn bị danh sách các trường hợp kiểm thử cho luồng chạy bình thường và các lỗi thường gặp.
 
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
+- Xác định các mục workshop còn chứa nội dung mẫu cần thay bằng hướng dẫn thực hiện pipeline dữ liệu điện năng.
 
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Phân biệt rõ các công việc đã hoàn thành trên máy và các công việc dự kiến triển khai trên AWS để nội dung báo cáo phản ánh đúng tiến độ dự án.
