@@ -16,11 +16,11 @@ pre: " <b> 1.8. </b> "
 
 | Day | Activities | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
-| 2 | - Study the Parquet format and its benefits for querying data stored in S3.<br>- Identify the fields to retain in the project's clean dataset. | 23/11/2026 | — | [Columnar Storage Formats in Athena](https://docs.aws.amazon.com/athena/latest/ug/columnar-storage.html) |
-| 3 | - Learn how to partition data by respondent and date.<br>- Outline the S3 path structure for the `clean/` data zone. | 24/11/2026 | — | [Partitioning Data in Athena](https://docs.aws.amazon.com/athena/latest/ug/partitions.html) |
-| 4 | - Study the role of AWS Glue Data Catalog in Athena.<br>- Draft the table schema for the electricity dataset. | 25/11/2026 | — | [AWS Glue Data Catalog](https://docs.aws.amazon.com/glue/latest/dg/catalog-and-crawler.html) |
-| 5 | **Planned:** Learn how to write Athena queries to identify peak demand hours and compare actual demand with forecasts. | 26/11/2026 (planned) | — | [Amazon Athena SELECT](https://docs.aws.amazon.com/athena/latest/ug/select.html) |
-| 6 | **Planned:** Compile test cases for AWS deployment and review the corresponding workshop documentation. | 27/11/2026 (planned) | — | [Testing Lambda Functions](https://docs.aws.amazon.com/lambda/latest/dg/testing-functions.html) |
+| 2 | - Study the Parquet format and its benefits for querying data stored in S3.<br>- Identify the fields to retain in the project's clean dataset. | 23/11/2026 | 23/11/2026 | [Columnar Storage Formats in Athena](https://docs.aws.amazon.com/athena/latest/ug/columnar-storage.html) |
+| 3 | - Learn how to partition data by respondent and date.<br>- Outline the S3 path structure for the `clean/` data zone. | 24/11/2026 | 24/11/2026 | [Partitioning Data in Athena](https://docs.aws.amazon.com/athena/latest/ug/partitions.html) |
+| 4 | - Study the role of AWS Glue Data Catalog in Athena.<br>- Draft the table schema for the electricity dataset. | 25/11/2026 | 25/11/2026 | [AWS Glue Data Catalog](https://docs.aws.amazon.com/glue/latest/dg/catalog-and-crawler.html) |
+| 5 | **Planned:** Learn how to write Athena queries to identify peak demand hours and compare actual demand with forecasts. | 26/11/2026 | 26/11/2026v | [Amazon Athena SELECT](https://docs.aws.amazon.com/athena/latest/ug/select.html) |
+| 6 | **Planned:** Compile test cases for AWS deployment and review the corresponding workshop documentation. | 27/11/2026 | 27/11/2026 | [Testing Lambda Functions](https://docs.aws.amazon.com/lambda/latest/dg/testing-functions.html) |
 
 ### Expected Week 8 Outcomes
 
@@ -38,12 +38,3 @@ pre: " <b> 1.8. </b> "
   - **Athena:** Query the data.
 - Prepare an approach for querying peak electricity demand and forecast errors.
 - List test cases for valid data, missing records, duplicate records, and pipeline reruns.
-
-### Challenges and Next Steps
-
-- Finalize the schema and partitioning structure before creating the Athena table.
-- Test with a small data range before expanding the scope.
-
-### Weekly Status
-
-Data design and the AWS querying approach are being prepared. Completion dates and results will be updated after each activity is performed.

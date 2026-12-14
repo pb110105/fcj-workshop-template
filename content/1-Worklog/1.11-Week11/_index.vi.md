@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 11"
-date: 2024-01-01
-weight: 2
+date: 2026-12-14
+weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 11:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Cập nhật hướng dẫn workshop theo đề tài pipeline dữ liệu điện năng.
+- Viết hướng dẫn chạy pipeline trên máy và trình bày kết quả kiểm thử đã có.
+- Chuẩn bị bản nháp bài blog kỹ thuật.
+- Cập nhật phần tổng hợp sự kiện và rà soát tính thống nhất của báo cáo thực tập.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | Rà soát cấu trúc workshop. Xác định các mục còn nội dung mẫu cần thay thế và sắp xếp hướng dẫn theo quy trình xử lý dữ liệu điện năng. | 14/12/2026 | 14/12/2026 | Bản đề xuất và mã nguồn tài liệu workshop |
+| 3 | Viết hướng dẫn chuẩn bị môi trường và cấu hình, gồm các công cụ cần thiết, thiết lập EIA API key và các file cấu hình. | 15/12/2026 | 15/12/2026 | README và các file cấu hình của dự án |
+| 4 | Viết hướng dẫn thu thập, kiểm tra chất lượng và phân tích dữ liệu trên máy. Bổ sung kết quả kiểm thử đã có và ảnh minh họa. | 16/12/2026 | 16/12/2026 | Các script pipeline và báo cáo kiểm thử trên máy |
+| 5 | Tiếp tục bản nháp bài blog về kiến trúc RAG trên AWS. Rà soát sơ đồ và giải thích vai trò của từng thành phần. | 17/12/2026 | 17/12/2026 | Bản nháp bài blog và sơ đồ kiến trúc |
+| 6 | Cập nhật trang tổng hợp sự kiện theo các bài thu hoạch thực tế. Rà soát nội dung tiếng Việt và tiếng Anh, ngày tháng, số thứ tự và liên kết nội bộ. | 18/12/2026 | 18/12/2026 | Các bài thu hoạch sự kiện và mã nguồn báo cáo thực tập |
 
-### Kết quả đạt được tuần 11:
+### Kết quả đạt được trong tuần 11:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Sẽ cập nhật vào cuối tuần dựa trên các công việc thực tế đã hoàn thành.

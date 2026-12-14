@@ -16,11 +16,11 @@ pre: " <b> 1.9. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- | --- |
-| 2 | - Review the report sections that need updates.<br>- Identify information to include in the event participation records. | 30/11/2026 | — | [FCAJ Report Requirements](https://hcm-rules.awsfcaj.com/3-project/) |
-| 3 | - Review the differences between chatbots, AI agents, and RAG applications.<br>- Consider a document question-answering assistant as a technical blog topic. | 01/12/2026 | — | [Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html) |
+| 2 | - Review the report sections that need updates.<br>- Identify information to include in the event participation records. | 30/11/2026 | 30/11/2026 | [FCAJ Report Requirements](https://hcm-rules.awsfcaj.com/3-project/) |
+| 3 | - Review the differences between chatbots, AI agents, and RAG applications.<br>- Consider a document question-answering assistant as a technical blog topic. | 01/12/2026 | 01/12/2026 | [Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html) |
 | 4 | - Draft a blog article about an internal document assistant using Amazon Bedrock and RAG.<br>- Prepare an architecture diagram using official AWS icons. | 02/12/2026 | 02/12/2026 | [AWS Architecture Icons](https://aws.amazon.com/architecture/icons/), [RAG Retrieval Process](https://docs.aws.amazon.com/bedrock/latest/userguide/kb-how-retrieval.html) |
 | 5 | - Revise the architecture diagram by removing unnecessary captions.<br>- Prepare the Week 9 worklog. | 03/12/2026 | 03/12/2026 | [AWS Architecture Icons](https://aws.amazon.com/architecture/icons/) |
-| 6 | - Review the blog article and check that its explanations match the diagram.<br>- Prepare the final text and image for submission to the community group. | 04/12/2026 | — | [Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html) |
+| 6 | - Review the blog article and check that its explanations match the diagram.<br>- Prepare the final text and image for submission to the community group. | 04/12/2026 | 04/12/2026 | [Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html) |
 
 ### Achievements
 

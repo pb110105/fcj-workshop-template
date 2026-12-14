@@ -16,11 +16,11 @@ pre: " <b> 1.9. </b> "
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | - Rà soát các mục cần cập nhật trong báo cáo.<br>- Xác định thông tin cần bổ sung cho phần tham gia sự kiện. | 30/11/2026 | — | [Yêu cầu báo cáo FCAJ](https://hcm-rules.awsfcaj.com/3-project/) |
-| 3 | - Tìm hiểu sự khác nhau giữa chatbot, AI Agent và ứng dụng RAG.<br>- Xem xét chủ đề trợ lý hỏi đáp tài liệu cho bài blog kỹ thuật. | 01/12/2026 | — | [Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html) |
+| 2 | - Rà soát các mục cần cập nhật trong báo cáo.<br>- Xác định thông tin cần bổ sung cho phần tham gia sự kiện. | 30/11/2026 | 30/11/2026 | (https://hcm-rules.awsfcaj.com/3-project/) |
+| 3 | - Tìm hiểu sự khác nhau giữa chatbot, AI Agent và ứng dụng RAG.<br>- Xem xét chủ đề trợ lý hỏi đáp tài liệu cho bài blog kỹ thuật. | 01/12/2026 | 01/12/2026 | [Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html) |
 | 4 | - Soạn bài blog về trợ lý hỏi đáp tài liệu nội bộ sử dụng Amazon Bedrock và RAG.<br>- Chuẩn bị sơ đồ kiến trúc bằng bộ icon AWS chính thức. | 02/12/2026 | 02/12/2026 | [AWS Architecture Icons](https://aws.amazon.com/architecture/icons/), [Quy trình truy xuất RAG](https://docs.aws.amazon.com/bedrock/latest/userguide/kb-how-retrieval.html) |
 | 5 | - Chỉnh sửa sơ đồ kiến trúc, bỏ các chú thích không cần thiết.<br>- Chuẩn bị nội dung Worklog Tuần 9. | 03/12/2026 | 03/12/2026 | [AWS Architecture Icons](https://aws.amazon.com/architecture/icons/) |
-| 6 | - Rà soát bài blog và đối chiếu nội dung với sơ đồ kiến trúc.<br>- Chuẩn bị bài viết và ảnh để gửi lên nhóm cộng đồng. | 04/12/2026 | — | [Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html) |
+| 6 | - Rà soát bài blog và đối chiếu nội dung với sơ đồ kiến trúc.<br>- Chuẩn bị bài viết và ảnh để gửi lên nhóm cộng đồng. | 04/12/2026 | 04/12/2026 | [Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html) |
 
 ### Kết quả đạt được tuần 9
 

@@ -17,11 +17,11 @@ pre: " <b> 1.10. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | Review the data collection, quality validation, and analysis steps. Summarize the existing local test results and remaining tasks. | 07/12/2026 | 07/12/2026 | Project source code and test reports |
-| 3 | Review the proposed roles of Amazon S3, AWS Lambda, and AWS SAM in the cloud version of the pipeline. | 08/12/2026 | 08/12/2026 | Project proposal and architecture diagram |
-| 4 | Review the approach for storing the EIA API key, configuring scheduled execution, and recording execution logs. | 09/12/2026 | 09/12/2026 | Project architecture and deployment plan |
-| 5 | Prepare a testing checklist covering successful execution, missing data, duplicate records, API errors, and reruns. | 10/12/2026 | 10/12/2026 | Existing data quality checks and local test results |
-| 6 | Review the proposal and workshop outline. List the sections that need implementation results, screenshots, and updated instructions. | 11/12/2026 | 11/12/2026 | Internship report and workshop documentation |
+| 2 | -Review the data collection, quality validation, and analysis steps.<br> -Summarize local test results and remaining tasks. | 07/12/2026 | 07/12/2026 | https://www.eia.gov/opendata/documentation.php |
+| 3 | -Review the roles of Amazon S3, AWS Lambda, and AWS SAM in the proposed AWS pipeline deployment. | 08/12/2026 | 08/12/2026 | https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html <br> https://docs.aws.amazon.com/lambda/latest/dg/welcome.html <br> https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html |
+| 4 | -Review the approach for storing the EIA API key, scheduling automated execution, and recording execution logs. | 09/12/2026 | 09/12/2026 | https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html <br> https://docs.aws.amazon.com/scheduler/latest/UserGuide/what-is-scheduler.html <br> https://docs.aws.amazon.com/lambda/latest/dg/monitoring-cloudwatchlogs.html |
+| 5 | -Prepare a testing checklist covering successful execution, missing data, duplicate records, API errors, and pipeline reruns. | 10/12/2026 | 10/12/2026 | https://www.eia.gov/opendata/documentation.php |
+| 6 | -Review the proposal and workshop content.<br> -List the sections requiring implementation results, screenshots, and detailed instructions. | 11/12/2026 | 11/12/2026 | https://github.com/pb110105/fcj-workshop-template/tree/main/content/2-Proposal <br> https://github.com/pb110105/fcj-workshop-template/tree/main/content/5-Workshop |
 
 ### Week 10 Achievements:
 
@@ -37,9 +37,3 @@ pre: " <b> 1.10. </b> "
   - Define and deploy cloud resources using AWS SAM.
   - Configure scheduled execution and monitoring.
   - Prepare data for querying with Amazon Athena.
-
-- Prepared a testing checklist for normal execution and common failure cases.
-
-- Identified the workshop sections that still contain sample content and need to be replaced with instructions for the electricity data pipeline.
-
-- Separated completed local work from planned AWS work to keep the report consistent with the actual project progress.

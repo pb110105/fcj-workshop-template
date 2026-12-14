@@ -1,75 +1,33 @@
 ---
 title: "Week 5 Worklog"
 date: 2026-11-02
-weight: 1
+weight: 5
 chapter: false
 pre: "<b>1.5.</b>"
 ---
 
 ### Week 5 Objectives:
 
-- Explore AWS services for monitoring, automation, and cloud resource management.
-- Understand the core features and use cases of Amazon EventBridge Scheduler, AWS Lambda, and Amazon CloudWatch.
-- Learn about configuration management, security, and storage services, including AWS Systems Manager Parameter Store, AWS Key Management Service (KMS), and Amazon S3.
-- Practice monitoring cloud infrastructure using Amazon CloudWatch Metrics, Logs, Alarms, and Dashboards.
-- Understand AWS Access Key security best practices, performance optimization, resource efficiency, and AWS cost estimation.
+- Explore AWS automation, monitoring, configuration, and storage services.
+- Practice using CloudWatch Metrics, Logs, Alarms, and Dashboards.
+- Review credential security, performance efficiency, and cost estimation.
 
 ### Tasks to be carried out this week:
 
-| Day | Tasks | Start Date | Completion Date | References |
-|---|---|---|---|---|
-| 2 | Explore AWS automation and monitoring services, including Amazon EventBridge Scheduler, AWS Lambda, and Amazon CloudWatch. | 02/11/2026 | 02/11/2026 | [AWS Cloud Journey](https://cloudjourney.awsstudygroup.com/) |
-| 3 | Study AWS configuration management, security, and storage services, including AWS Systems Manager Parameter Store, AWS KMS, and Amazon S3. | 03/11/2026 | 03/11/2026 | [AWS Cloud Journey](https://cloudjourney.awsstudygroup.com/) |
-| 4 | Learn about Amazon CloudWatch architecture and features. Practice monitoring CloudWatch Metrics and collecting and analyzing data using CloudWatch Logs. | 04/11/2026 | 04/11/2026 | [AWS Cloud Journey](https://cloudjourney.awsstudygroup.com/) |
-| 5 | Practice configuring CloudWatch Alarms, explore CloudWatch Dashboards, and clean up AWS resources after completing the hands-on exercises. | 05/11/2026 | 05/11/2026 | [AWS Cloud Journey](https://cloudjourney.awsstudygroup.com/) |
-| 6 | Review AWS Access Key security best practices, including key management and deletion. Explore Performance Efficiency in the AWS Well-Architected Framework and AWS cost estimation methods. | 06/11/2026 | 06/11/2026 | [AWS Learning Resources](https://www.youtube.com/watch?v=2cRLnzu3kYc) |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| 2 | - Study EventBridge Scheduler, AWS Lambda, and CloudWatch.<br>- Explore how these services support scheduled tasks and monitoring. | 02/11/2026 | 02/11/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 3 | - Study Parameter Store, AWS KMS, and Amazon S3 for configuration management, encryption, and storage. | 03/11/2026 | 03/11/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 4 | - Practice viewing CloudWatch Metrics.<br>- Explore Log Groups, Log Streams, and log analysis for troubleshooting. | 04/11/2026 | 04/11/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 5 | - Configure CloudWatch alarm thresholds and explore Dashboards.<br>- Clean up resources after the exercises. | 05/11/2026 | 05/11/2026 | https://cloudjourney.awsstudygroup.com/ |
+| 6 | - Review access key management and deletion.<br>- Study Performance Efficiency and AWS cost estimation. | 06/11/2026 | 06/11/2026 | https://www.youtube.com/watch?v=2cRLnzu3kYc |
 
 ### Week 5 Achievements:
 
-**1. Exploring AWS Automation and Monitoring Services**
-
-- Studied Amazon EventBridge Scheduler and its ability to schedule automated tasks on AWS.
-- Learned about AWS Lambda and the serverless computing model, which allows applications to run without directly managing servers.
-- Understood the role of Amazon CloudWatch in monitoring AWS resources, collecting operational data, and tracking system performance.
-- Explored how EventBridge Scheduler, Lambda, and CloudWatch can work together to support automation and monitoring workflows.
-
-**2. Configuration Management, Security, and Storage**
-
-- Explored AWS Systems Manager Parameter Store for managing application configuration parameters.
-- Learned about AWS Key Management Service (KMS) and its role in managing encryption keys and protecting sensitive data.
-- Studied Amazon S3 and its fundamental concepts, including Buckets, Objects, and Storage Classes.
-- Understood the importance of protecting sensitive information, managing access permissions, and securing data in AWS environments.
-
-**3. Practicing Amazon CloudWatch Metrics and Logs**
-
-- Became familiar with the Amazon CloudWatch management interface.
-- Learned how CloudWatch Metrics are used to monitor AWS resource performance.
-- Practiced viewing and analyzing monitoring data through CloudWatch Metrics.
-- Explored CloudWatch Logs and its main components, including Log Groups and Log Streams.
-- Practiced reviewing log data to support system monitoring and troubleshooting.
-- Understood the differences between Metrics and Logs in cloud infrastructure monitoring.
-
-**4. Practicing CloudWatch Alarms and Dashboards**
-
-- Learned how to create CloudWatch Alarms based on monitoring metrics.
-- Practiced configuring alarm thresholds to monitor AWS resource conditions.
-- Explored CloudWatch Dashboards and their capabilities for visualizing monitoring data.
-- Understood how dashboards can display multiple important metrics in a centralized interface.
-- Reviewed and cleaned up AWS resources after completing the hands-on exercises to minimize unnecessary costs.
-
-**5. AWS Access Key Security and Architecture Optimization**
-
-- Understood the roles of Access Key ID and Secret Access Key in accessing AWS services through programming tools and the AWS CLI.
-- Learned about the security risks associated with improperly stored AWS access keys.
-- Reviewed AWS access key security best practices, including minimizing long-term credentials, controlling permissions, and deleting unused keys.
-- Studied the Performance Efficiency pillar of the AWS Well-Architected Framework.
-- Learned about the differences between performance optimization and efficient resource utilization.
-- Explored the factors affecting AWS service costs and basic methods for estimating cloud infrastructure expenses.
-
-**6. Knowledge and Experience Gained**
-
-- Developed a better understanding of AWS monitoring and automation services.
-- Gained foundational knowledge of CloudWatch Metrics, Logs, Alarms, and Dashboards.
-- Learned how AWS services support configuration management, security, and cloud storage.
-- Improved awareness of credential security and responsible AWS resource management.
-- Understood the importance of system monitoring, performance optimization, and cost control when operating cloud infrastructure.
+- Understood how EventBridge Scheduler, Lambda, and CloudWatch work together to automate and monitor tasks.
+- Learned the roles of Parameter Store, KMS, and S3 in managing configuration, protecting sensitive data, and storing files.
+- Practiced viewing CloudWatch Metrics and reviewing logs for monitoring and troubleshooting.
+- Configured alarm thresholds and explored Dashboards for displaying multiple metrics.
+- Cleaned up resources used in the exercises to avoid unnecessary costs.
+- Reviewed credential security practices, including limiting long-term credentials and deleting unused access keys.
+- Studied the Performance Efficiency pillar and the main factors affecting AWS cost estimates.
