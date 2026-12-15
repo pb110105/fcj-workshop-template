@@ -178,6 +178,6 @@ I found that questions about errors and practical situations could clarify issue
 
 ### Photos from the Event
 
-![Check-in in FCAJ Community Day](/images/4-Events/4.1-Event1/event1.jpg)
+![Check-in in FCAJ Community Day](fcj-workshop-template/static/images/4-Events/4.1-Event1/event1.jpg)
 
 > The event gave me clearer direction for my personal project and helped me appreciate the value of learning from the AWS community’s practical experience.
