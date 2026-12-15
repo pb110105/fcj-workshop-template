@@ -93,4 +93,4 @@ Xây dựng trợ lý tài liệu không chỉ là kết nối mô hình AI vớ
 Thiết kế này hướng đến việc giúp người dùng tìm thông tin nhanh hơn, kiểm tra được nguồn và nhận biết khi chưa đủ căn cứ để trả lời.
 
 Link bài viết: https://www.facebook.com/share/p/1HxeQsJDfb/
-
+![Post](/fcj-workshop-template/images/blog2.png)

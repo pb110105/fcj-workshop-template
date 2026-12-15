@@ -93,3 +93,4 @@ Building a document assistant involves more than connecting a model to PDF files
 The proposed design aims to help users find information faster, inspect its sources, and recognize when the available evidence is insufficient.
 
 Link Post: https://www.facebook.com/share/p/1HxeQsJDfb/
+![Post](/fcj-workshop-template/images/blog2.png)
