@@ -177,6 +177,6 @@ Tôi nhận thấy những câu hỏi về lỗi và tình huống thực tế c
 - **Duy trì tiến độ bằng việc nhỏ:** Chia công việc thành từng phần, ghi lại kết quả và cập nhật tài liệu giúp quá trình thực hiện dễ kiểm soát hơn.
 
 ### Một số hình ảnh khi tham gia sự kiện
-![Check-in tại FCAJ Community Day](fcj-workshop-template/static/images/4-Events/4.1-Event1/event1.jpg)
+![Check-in tại FCAJ Community Day](/fcj-workshop-template/images/4-Events/4.1-Event1/event1.jpg)
 
 > Sự kiện giúp tôi có thêm định hướng cho project cá nhân và nhận ra giá trị của việc học hỏi từ kinh nghiệm thực tế của cộng đồng AWS.
