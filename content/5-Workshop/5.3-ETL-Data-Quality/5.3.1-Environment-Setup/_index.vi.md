@@ -20,7 +20,7 @@ terraform -version
 
 Các lệnh cần hiển thị phiên bản của công cụ tương ứng.
 
-![Kiểm tra phiên bản công cụ](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/5.3.1/tools-version.png)
+![Kiểm tra phiên bản công cụ](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/tools-version.png)
 
 #### 2. Kiểm tra thư mục mã nguồn
 
@@ -44,7 +44,7 @@ Các file chính sử dụng trong phần xử lý dữ liệu lịch sử gồm
 
 Ngoài ra, thư mục còn chứa các file phục vụ xử lý dữ liệu theo giờ, kiểm tra chất lượng, chuyển đổi dữ liệu, ghi vào DynamoDB và tổng hợp dữ liệu. Trong phần xử lý lịch sử, bạn chỉ cần chạy lần lượt ba file chính nêu trên.
 
-![Thư mục mã nguồn ETL](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/5.3.1/source-files.png)
+![Thư mục mã nguồn ETL](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/source-files.png)
 
 #### 3. Kiểm tra môi trường Python
 
@@ -61,7 +61,7 @@ Sử dụng trực tiếp Python trong môi trường ảo để chạy các scr
 Nếu chưa có thư mục `.venv`, cần tạo môi trường và cài đầy đủ thư viện theo hướng dẫn mã nguồn trước khi tiếp tục.
 {{% /notice %}}
 
-![Kiểm tra môi trường Python](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/5.3.1/python-environment.png)
+![Kiểm tra môi trường Python](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/python-environment.png)
 
 #### 4. Đăng nhập và kiểm tra truy cập AWS
 
@@ -79,7 +79,7 @@ aws sts get-caller-identity --profile urban-aqi --region ap-southeast-2 --no-cli
 
 Kiểm tra kết quả trả về đúng tài khoản và IAM user được cấp cho mình.
 
-![Kiểm tra danh tính AWS](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/5.3.1/aws-identity.png)
+![Kiểm tra danh tính AWS](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/aws-identity.png)
 
 #### 5. Chuẩn bị dữ liệu đầu vào
 
@@ -107,4 +107,4 @@ Get-ChildItem .\data_bronze\openaq -Recurse -File |
 
 Đảm bảo dữ liệu thời tiết từ phần Ingestion cũng nằm đúng đường dẫn mà script ghép dữ liệu sử dụng.
 
-![Dữ liệu OpenAQ đã đồng bộ](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/5.3.1/bronze-data.png)
+![Dữ liệu OpenAQ đã đồng bộ](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/bronze-data.png)
