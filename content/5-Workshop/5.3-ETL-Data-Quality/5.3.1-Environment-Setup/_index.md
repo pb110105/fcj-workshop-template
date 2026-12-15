@@ -20,7 +20,7 @@ terraform -version
 
 Each command should display the version of the corresponding tool.
 
-![Check tool versions](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/5.3.1/tools-version.png)
+![Check tool versions](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/tools-version.png)
 
 #### 2. Check the Source Code Directory
 
@@ -44,7 +44,7 @@ The main scripts used for historical data processing are:
 
 The directory also contains files for hourly data processing, quality validation, data transformation, writing to DynamoDB, and data aggregation. For historical processing, you only need to run the three main scripts above in order.
 
-![ETL source code directory](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/5.3.1/source-files.png)
+![ETL source code directory](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/source-files.png)
 
 #### 3. Check the Python Environment
 
@@ -61,7 +61,7 @@ Use the Python executable in the virtual environment directly to run the scripts
 If the `.venv` directory does not exist, create the environment and install all required libraries according to the source code instructions before continuing.
 {{% /notice %}}
 
-![Check the Python environment](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/5.3.1/python-environment.png)
+![Check the Python environment](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/python-environment.png)
 
 #### 4. Sign In and Verify AWS Access
 
@@ -79,7 +79,7 @@ aws sts get-caller-identity --profile urban-aqi --region ap-southeast-2 --no-cli
 
 Verify that the output shows the correct AWS account and the IAM user assigned to you.
 
-![Verify AWS identity](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/5.3.1/aws-identity.png)
+![Verify AWS identity](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/aws-identity.png)
 
 #### 5. Prepare the Input Data
 
@@ -109,4 +109,4 @@ Get-ChildItem .\data_bronze\openaq -Recurse -File |
 
 Ensure that the weather data from the Ingestion section is also located at the path used by the data joining script.
 
-![Synced OpenAQ data](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/5.3.1/bronze-data.png)
+![Synced OpenAQ data](/fcj-workshop-template/images/5-Workshop/5.3-ETL-Data-Quality/bronze-data.png)
