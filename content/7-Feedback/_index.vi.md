@@ -1,44 +1,54 @@
 ---
 title: "Chia sẻ, đóng góp ý kiến"
-date: 2024-01-01
+date: 2026-12-16
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
->Tại đây bạn có thể tự do đóng góp ý kiến cá nhân về những trải nghiệm khi tham gia chương trình First Cloud AI Journey, giúp team FCAJ cải thiện những vấn đề còn thiếu sót dựa trên các hạng mục sau:
 
 ### Đánh giá chung
 
-**1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Các thành viên trong FCAJ luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi giao lưu hoặc team bonding để mọi người hiểu nhau hơn.
+**1. Môi trường học tập và thực hành**
 
-**2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
+Chương trình First Cloud AI Journey giúp mình tiếp cận AWS thông qua tài liệu, bài thực hành và dự án. Việc tự triển khai, gặp lỗi rồi kiểm tra lại kết quả giúp mình hiểu rõ hơn cách các dịch vụ hoạt động cùng nhau.
 
-**3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
+**2. Tài liệu và sự hỗ trợ từ cộng đồng**
 
-**4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
+Các tài liệu hướng dẫn là điểm bắt đầu hữu ích khi mình chưa quen với AWS. Những buổi chia sẻ cộng đồng cũng giúp mình có thêm góc nhìn về xây dựng hệ thống, bảo mật và quản lý chi phí.
 
-**5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
+Tuy nhiên, giao diện AWS có thể khác với hình minh họa trong tài liệu, khiến người mới mất thời gian tìm chức năng. Mình mong các hướng dẫn được cập nhật thường xuyên và có thêm ghi chú về những thay đổi này.
 
-**6. Chính sách / phúc lợi cho thực tập sinh**  
-Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi đào tạo nội bộ là một điểm cộng lớn.
+**3. Sự phù hợp với chuyên ngành**
 
+Là sinh viên ngành Kỹ thuật dữ liệu, mình có cơ hội áp dụng Python và kiến thức xử lý dữ liệu vào đồ án Urban AQI Weather Lakehouse trên AWS. Phần ETL/DQ giúp mình thực hành làm sạch dữ liệu, ghép dữ liệu thời tiết, kiểm tra chất lượng và lưu kết quả trên các dịch vụ AWS.
 
-### Một số câu hỏi khác
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
+**4. Cơ hội phát triển kỹ năng**
 
+Ngoài kiến thức kỹ thuật, mình được rèn luyện cách đọc tài liệu, tìm nguyên nhân lỗi, kiểm thử và viết hướng dẫn. Khi chuẩn bị workshop, mình nhận ra rằng hướng dẫn cần đủ rõ để người khác có thể thực hiện lại từ bước chuẩn bị đến kiểm tra kết quả.
 
-### Đề xuất & mong muốn
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-- Góp ý khác (tự do chia sẻ):
+**5. Làm việc nhóm**
+
+Đồ án giúp mình hiểu tầm quan trọng của việc thống nhất cấu trúc dữ liệu và trách nhiệm giữa các thành viên. Khi kết nối phần Ingestion, ETL và API/Web, những thông tin như tên trường, định dạng thời gian và đường dẫn lưu trữ cần được trao đổi rõ ràng để tránh lỗi khi tích hợp.
+
+### Điều mình hài lòng nhất
+
+Mình hài lòng nhất với cơ hội đưa kiến thức đã học vào một luồng xử lý có kết quả thực tế trên AWS. Việc kiểm tra message qua SQS, xem log Lambda, đối chiếu dữ liệu trên S3 và DynamoDB, rồi nhận cảnh báo SNS giúp mình hiểu rõ hơn từng bước của hệ thống.
+
+### Những điểm có thể cải thiện
+
+- Có hướng dẫn khởi đầu rõ hơn về tài khoản AWS, quyền truy cập, công cụ cần cài và quản lý chi phí.
+- Bổ sung các lỗi thường gặp cùng cách kiểm tra, đặc biệt với AWS CLI, IAM và Terraform.
+- Làm rõ yêu cầu báo cáo, blog, sự kiện và workshop ngay từ đầu để người tham gia chủ động chuẩn bị.
+- Có các mốc rà soát tiến độ để phát hiện sớm sự khác nhau giữa nội dung báo cáo và phần triển khai thực tế.
+
+### Đề xuất và mong muốn
+
+Mình đề xuất bổ sung một checklist ngắn cho từng giai đoạn: chuẩn bị môi trường, triển khai, kiểm thử, viết tài liệu và dọn dẹp tài nguyên. Mỗi bài thực hành nên nêu rõ kết quả cần đạt và cách xác minh, giúp người học biết mình đã thực hiện đúng hay chưa.
+
+Với đồ án nhóm, nên thống nhất sớm cấu trúc đầu vào, đầu ra, cách quản lý mã nguồn và tài nguyên dùng chung. Điều này sẽ giúp quá trình tích hợp và bàn giao thuận lợi hơn.
+
+### Khả năng giới thiệu chương trình
+
+Mình sẵn sàng giới thiệu First Cloud AI Journey cho những bạn muốn tìm hiểu AWS và sẵn sàng dành thời gian tự học, thực hành. Chương trình phù hợp với người muốn xây dựng dự án, rèn luyện khả năng giải quyết vấn đề và học hỏi từ cộng đồng.
+
+Mình cũng mong tiếp tục tham gia các hoạt động cộng đồng và phát triển thêm kiến thức về xử lý dữ liệu trên AWS sau kỳ thực tập.
