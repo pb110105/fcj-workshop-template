@@ -64,7 +64,7 @@ Ví dụ đoạn `Condition` trong Trust Policy:
 
 ### Sơ đồ luồng hoạt động (Architecture Flow)
 
-![AWS IAM & STS: Cross-Account AssumeRole Flow](/images/3-BlogsPosted/3.3-Blog3/blog3-iam-sts-assumerole-flow.png)
+![AWS IAM & STS: Cross-Account AssumeRole Flow](/fcj-workshop-template/images/3-BlogsPosted/3.3-Blog3/blog3-iam-sts-assumerole-flow.png)
 
 ### Kết luận
 
@@ -72,7 +72,7 @@ Bỏ Access Key cố định để chuyển sang IAM Role và AWS STS là bướ
 
 ### Hình ảnh bài đăng trên AWS Study Group VN
 
-![Bài viết Blog 3 trên AWS Study Group VN](/images/3-BlogsPosted/3.3-Blog3/blog3-fb-post.png)
+![Bài viết Blog 3 trên AWS Study Group VN](/fcj-workshop-template/images/3-BlogsPosted/3.3-Blog3/blog3-fb-post.png)
 
 ### Tài liệu tham khảo (AWS Docs)
 

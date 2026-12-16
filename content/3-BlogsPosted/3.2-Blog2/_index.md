@@ -100,4 +100,4 @@ The proposed design aims to help users find information faster, inspect its sour
 
 **Link Post:** <https://www.facebook.com/share/p/1HxeQsJDfb/>
 
-![Post](/images/3-BlogsPosted/3.2-Blog2/blog2.png)
+![Post](/fcj-workshop-template/images/3-BlogsPosted/3.2-Blog2/blog2.png)

@@ -49,7 +49,7 @@ Giả sử cùng một thư mục ngày có tổng dung lượng **100 MB**, nh�
 
 Khi truy vấn, Athena phải tốn rất nhiều thời gian để liệt kê danh sách object trên S3, mở hàng chục nghìn kết nối HTTP, đọc phần header/footer của từng file, đồng thời làm tăng số lượng yêu cầu `GET` lên S3. Lúc này, nút thắt không nằm ở tốc độ tính toán SQL mà nằm ở **chi phí I/O và metadata overhead**.
 
-![Sơ đồ so sánh tối ưu truy vấn Amazon Athena trên S3: Row-based vs Columnar & Partitioning](/images/3-BlogsPosted/3.1-Blog1/athena-optimization.png)
+![Sơ đồ so sánh tối ưu truy vấn Amazon Athena trên S3: Row-based vs Columnar & Partitioning](/fcj-workshop-template/images/3-BlogsPosted/3.1-Blog1/athena-optimization.png)
 
 ---
 
@@ -82,4 +82,4 @@ Theo tài liệu hướng dẫn tối ưu hiệu năng của AWS, mỗi kỹ thu
 * [Using columnar storage formats (Parquet / ORC)](https://docs.aws.amazon.com/athena/latest/ug/columnar-storage.html)
 * [Amazon Athena Pricing (Data scanned model)](https://aws.amazon.com/athena/pricing/)
 
-![Blog 1 trên AWS Study Group](/images/3-BlogsPosted/3.1-Blog1/blog1-fb-post.png)
+![Blog 1 trên AWS Study Group](/fcj-workshop-template/images/3-BlogsPosted/3.1-Blog1/blog1-fb-post.png)

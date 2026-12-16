@@ -100,4 +100,4 @@ Thiết kế này hướng đến việc giúp người dùng tìm thông tin nh
 
 **Link bài viết:** <https://www.facebook.com/share/p/1HxeQsJDfb/>
 
-![Post](/images/3-BlogsPosted/3.2-Blog2/blog2.png)
+![Post](/fcj-workshop-template/images/3-BlogsPosted/3.2-Blog2/blog2.png)

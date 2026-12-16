@@ -49,7 +49,7 @@ Suppose a daily partition folder holds **100 MB** of data in total, but instead 
 
 During a query, Athena must spend significant time listing S3 objects, opening tens of thousands of HTTP connections, and reading headers/footers for every single file, while generating tens of thousands of S3 `GET` requests. At that point, the bottleneck is no longer SQL compute - it is **I/O and metadata overhead**.
 
-![Comparison of Amazon Athena Query Optimization on S3: Row-based vs Columnar & Partitioning](/images/3-BlogsPosted/3.1-Blog1/athena-optimization.png)
+![Comparison of Amazon Athena Query Optimization on S3: Row-based vs Columnar & Partitioning](/fcj-workshop-template/images/3-BlogsPosted/3.1-Blog1/athena-optimization.png)
 
 ---
 
@@ -82,5 +82,5 @@ According to AWS performance tuning guidance, every optimization technique comes
 * [Using columnar storage formats (Parquet / ORC)](https://docs.aws.amazon.com/athena/latest/ug/columnar-storage.html)
 * [Amazon Athena Pricing (Data scanned model)](https://aws.amazon.com/athena/pricing/)
 
-![Blog 1 on AWS Study Group](/images/3-BlogsPosted/3.1-Blog1/blog1-fb-post.png)
+![Blog 1 on AWS Study Group](/fcj-workshop-template/images/3-BlogsPosted/3.1-Blog1/blog1-fb-post.png)
 
