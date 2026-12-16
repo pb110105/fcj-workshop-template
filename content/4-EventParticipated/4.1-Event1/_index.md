@@ -50,4 +50,4 @@ It was also an opportunity to reflect on the knowledge being applied through the
 
 ### Photos from the Event
 
-![Attending Fireside Chat with Dr. Werner](/fcj-workshop-template/images/4-Events/4.1-Event1/event1.jpg)
+![Attending Fireside Chat with Dr. Werner](/fcj-workshop-template/images/4-Events/4.1-Event1/event1.png)
