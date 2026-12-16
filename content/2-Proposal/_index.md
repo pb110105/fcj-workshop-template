@@ -31,9 +31,9 @@ The architecture runs entirely in **ap-southeast-2 (Sydney)** and is divided int
 2. **Medallion Storage, Web Serving & BI Analytics:** Amazon S3 (Bronze, Silver, Gold, Reports — with S3 Lifecycle archiving old data to Glacier), Amazon DynamoDB, Query Lambda, API Gateway, CloudFront + S3 Static Web for End Users, and Gold Lambda, Amazon Athena, and Amazon QuickSight for Analysts.
 3. **Monitoring & Cost Control:** Amazon CloudWatch Dashboard (9 panels in a 3×3 grid in Vietnam time, plus a DLQ Alarm) and AWS Budgets.
 
-![Serverless Urban AQI & Weather Data Lakehouse Architecture](/images/2-Proposal/aws-architecture.png)
+![Serverless Urban AQI & Weather Data Lakehouse Architecture](/fcj-workshop-template/images/2-Proposal/aws-architecture.png)
 
-![Gold Star Schema ERD (5 Dim + 3 Fact)](/images/2-Proposal/gold-star-schema.png)
+![Gold Star Schema ERD (5 Dim + 3 Fact)](/fcj-workshop-template/images/2-Proposal/gold-star-schema.png)
 
 #### AWS Services Used
 * **Amazon EventBridge Scheduler:** Runs the Ingestion Lambda every hour and the Gold Lambda every day at 00:15 VN time.

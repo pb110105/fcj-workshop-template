@@ -31,9 +31,9 @@ Toàn bộ hệ thống vận hành tại vùng **ap-southeast-2 (Sydney)** và 
 2. **Lưu trữ Medallion, Phục vụ Web & Phân tích BI:** Amazon S3 (Bronze, Silver, Gold, Reports — kết hợp S3 Lifecycle chuyển lưu trữ lạnh Glacier cho dữ liệu cũ), Amazon DynamoDB, Query Lambda, API Gateway, CloudFront + S3 Static Web cho người dân; cùng Gold Lambda, Amazon Athena và Amazon QuickSight cho nhà phân tích.
 3. **Giám sát & Kiểm soát chi phí:** Amazon CloudWatch Dashboard (9 biểu đồ theo giờ Việt Nam, bố cục 3×3, kèm cảnh báo DLQ) và AWS Budgets.
 
-![Kiến trúc Serverless Urban AQI & Weather Data Lakehouse](/images/2-Proposal/aws-architecture.png)
+![Kiến trúc Serverless Urban AQI & Weather Data Lakehouse](/fcj-workshop-template/images/2-Proposal/aws-architecture.png)
 
-![Mô hình dữ liệu Gold Star Schema (5 Dim + 3 Fact)](/images/2-Proposal/gold-star-schema.png)
+![Mô hình dữ liệu Gold Star Schema (5 Dim + 3 Fact)](/fcj-workshop-template/images/2-Proposal/gold-star-schema.png)
 
 #### Các dịch vụ AWS sử dụng
 * **Amazon EventBridge Scheduler:** Kích hoạt Ingestion Lambda mỗi giờ và Gold Lambda hằng ngày lúc 00:15 giờ Việt Nam.
