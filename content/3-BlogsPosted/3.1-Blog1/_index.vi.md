@@ -81,3 +81,5 @@ Theo tài liệu hướng dẫn tối ưu hiệu năng của AWS, mỗi kỹ thu
 * [Partitioning data in Amazon Athena](https://docs.aws.amazon.com/athena/latest/ug/partitions.html)
 * [Using columnar storage formats (Parquet / ORC)](https://docs.aws.amazon.com/athena/latest/ug/columnar-storage.html)
 * [Amazon Athena Pricing (Data scanned model)](https://aws.amazon.com/athena/pricing/)
+
+![Blog 1 trên AWS Study Group](/images/3-BlogsPosted/3.1-Blog1/blog1-fb-post.png)

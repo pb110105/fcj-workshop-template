@@ -9,7 +9,7 @@ pre: " <b> 3.1. </b> "
 # Optimizing Amazon Athena Queries on S3: Why Partitioning Alone Is Not Enough
 
 {{% notice info %}}
-**Published Facebook Post (AWS Study Group):** [View original post on Facebook](https://www.facebook.com/share/p/1HntBj9tEe/)  
+**Published Facebook Post (AWS Study Group):** [View original post on Facebook](https://www.facebook.com/share/p/1HntBj9tEe/)
 **Published Date:** November 22, 2026
 {{% /notice %}}
 
@@ -81,4 +81,6 @@ According to AWS performance tuning guidance, every optimization technique comes
 * [Partitioning data in Amazon Athena](https://docs.aws.amazon.com/athena/latest/ug/partitions.html)
 * [Using columnar storage formats (Parquet / ORC)](https://docs.aws.amazon.com/athena/latest/ug/columnar-storage.html)
 * [Amazon Athena Pricing (Data scanned model)](https://aws.amazon.com/athena/pricing/)
+
+![Blog 1 on AWS Study Group](/images/3-BlogsPosted/3.1-Blog1/blog1-fb-post.png)
 

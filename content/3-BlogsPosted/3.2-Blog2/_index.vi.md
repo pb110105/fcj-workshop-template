@@ -1,5 +1,5 @@
 ---
-title: "Blog 2"
+title: "Blog 2 - Hỏi đáp tài liệu nội bộ bằng AI (RAG)"
 weight: 2
 chapter: false
 pre: " <b> 3.2. </b> "
@@ -7,11 +7,17 @@ pre: " <b> 3.2. </b> "
 
 # HỎI ĐÁP TÀI LIỆU NỘI BỘ BẰNG AI: MỘT CÁCH THIẾT KẾ TRÊN AWS
 
+{{% notice info %}}
+**Bài đăng công khai trên Facebook (AWS Study Group):** [Xem bài viết gốc trên Facebook](https://www.facebook.com/share/p/1HxeQsJDfb/)
+{{% /notice %}}
+
 Tìm kiếm thông tin trong tài liệu nội bộ có thể mất nhiều thời gian. Một quy trình nằm trong PDF, hướng dẫn sản phẩm ở thư mục khác, còn chính sách mới được cập nhật trong một phiên bản riêng. Ngay cả khi tìm được đúng file, người dùng vẫn phải đọc và tự tổng hợp thông tin.
 
 Bài viết này tìm hiểu một hướng xây dựng trợ lý hỏi đáp tài liệu bằng Amazon Bedrock và Retrieval-Augmented Generation (RAG). Người dùng có thể đặt câu hỏi bằng ngôn ngữ thông thường, nhận câu trả lời và xem nguồn tài liệu được sử dụng.
 
 Đây là kiến trúc đề xuất dựa trên quá trình tìm hiểu tài liệu, chưa được triển khai và kiểm thử thành hệ thống thực tế.
+
+---
 
 ### RAG giúp giải quyết việc gì?
 
@@ -46,7 +52,7 @@ Người quản trị đưa tài liệu lên S3 và bắt đầu đồng bộ Kn
 1. Người dùng đăng nhập thông qua Amazon Cognito.
 2. Ứng dụng gửi câu hỏi và token truy cập đến API Gateway.
 3. API Gateway kiểm tra token rồi chuyển yêu cầu đến Lambda.
-4. Lambda xác định phạm vi tài liệu người dùng được phép truy cập và gọi `RetrieveAndGenerate`.
+4. Lambda xác định phạm vi tài liệu người dùng được phép truy cập và gọi RetrieveAndGenerate.
 5. Bedrock Knowledge Bases tìm các đoạn liên quan và sử dụng mô hình để tạo câu trả lời.
 6. Ứng dụng hiển thị câu trả lời cùng thông tin nguồn.
 
@@ -92,5 +98,6 @@ Xây dựng trợ lý tài liệu không chỉ là kết nối mô hình AI vớ
 
 Thiết kế này hướng đến việc giúp người dùng tìm thông tin nhanh hơn, kiểm tra được nguồn và nhận biết khi chưa đủ căn cứ để trả lời.
 
-Link bài viết: https://www.facebook.com/share/p/1HxeQsJDfb/
-![Post](/fcj-workshop-template/images/blog2.png)
+**Link bài viết:** <https://www.facebook.com/share/p/1HxeQsJDfb/>
+
+![Post](/images/3-BlogsPosted/3.2-Blog2/blog2.png)
