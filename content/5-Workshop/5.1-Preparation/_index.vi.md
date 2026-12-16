@@ -4,7 +4,7 @@ date : "2026-12-15"
 weight : 1
 chapter : false
 pre : " <b> 5.1. </b> "
-draft : true
+draft : false
 ---
 
 Trước khi triển khai các tài nguyên AWS cho hệ thống **Serverless Urban Air Quality (AQI) & Weather Data Lakehouse**, nhóm thực hiện cấu hình một **IAM User Group** dùng chung và tạo **IAM User** riêng cho cả 4 thành viên. Cách làm này giúp các thành viên phối hợp trên cùng tài khoản AWS mà không gặp lỗi `Access Denied` khi tạo IAM Role cho Lambda, EventBridge, API Gateway hay CloudFront OAC.
