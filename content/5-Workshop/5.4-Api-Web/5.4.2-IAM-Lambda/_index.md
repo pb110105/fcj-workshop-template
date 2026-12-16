@@ -34,7 +34,7 @@ pre: " <b> 5.4.2. </b> "
 
 6. Click **Next**, name the inline policy **ReadAqiCityTablePolicy**, and click **Create policy**.
 
-![IAM Role urban-aqi-query-lambda-role with Least Privilege Policies](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/iam-query-lambda-role.png)
+![IAM Role urban-aqi-query-lambda-role with Least Privilege Policies](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/iam-query-lambda-role.png)
 
 ---
 
@@ -97,4 +97,4 @@ Create two test events in the Lambda **Test** tab:
    ```
    Confirm statusCode: 200 with the cities array containing all 5 cities.
 
-![Lambda Function urban-aqi-query-lambda Overview](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/urban-aqi-query-lambda.png)
+![Lambda Function urban-aqi-query-lambda Overview](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/urban-aqi-query-lambda.png)

@@ -24,7 +24,7 @@ Sau khi triển khai thành công bằng Terraform và chạy Smoke Test, bạn 
    - **Flexible time window:** OFF
    - **Target:** urban-aqi-ingestion-lambda (sử dụng role urban-aqi-eventbridge-scheduler-role).
 
-![EventBridge Scheduler](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/04-eventbridge-scheduler.png)
+![EventBridge Scheduler](/fcj-workshop-template/images/5-Workshop/5.2-Ingestion/04-eventbridge-scheduler.png)
 
 ---
 
@@ -37,12 +37,12 @@ Sau khi triển khai thành công bằng Terraform và chạy Smoke Test, bạn 
    - **Environment variables:** SSM_API_KEY_PARAM (`/urban-aqi/aqicn-api-key`) và SQS_QUEUE_URL
    - **Execution role:** urban-aqi-ingestion-lambda-role | **VPC:** Không gắn VPC.
 
-![Lambda Configuration](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/05-lambda-config.png)
+![Lambda Configuration](/fcj-workshop-template/images/5-Workshop/5.2-Ingestion/05-lambda-config.png)
 
 3. Chuyển sang tab **Monitor → View CloudWatch logs** (Log group `/aws/lambda/urban-aqi-ingestion-lambda`) để kiểm tra log lần chạy gần nhất có dòng:
    Ingestion summary: {"success": ["hanoi", "hochiminh", "danang", "haiphong", "cantho"], "failed": []}.
 
-![Lambda CloudWatch Logs](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/06-lambda-logs.png)
+![Lambda CloudWatch Logs](/fcj-workshop-template/images/5-Workshop/5.2-Ingestion/06-lambda-logs.png)
 
 ---
 
@@ -52,7 +52,7 @@ Sau khi triển khai thành công bằng Terraform và chạy Smoke Test, bạn 
    - **urban-aqi-ingestion-queue:** Có bản tin khả dụng (Messages available), `Visibility timeout = 180 seconds`, **Dead-letter queue** trỏ về urban-aqi-ingestion-dlq với `Maximum receives = 3`.
    - **urban-aqi-ingestion-dlq:** Số bản tin lỗi bằng **0**.
 
-![SQS Queues](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/07-sqs-queues.png)
+![SQS Queues](/fcj-workshop-template/images/5-Workshop/5.2-Ingestion/07-sqs-queues.png)
 
 2. Chọn urban-aqi-ingestion-queue → nhấn **Send and receive messages → Poll for messages**, bấm vào một bản tin để kiểm tra cấu trúc JSON gồm city, partition, aqi_data, weather_data và source.
 
@@ -60,7 +60,7 @@ Sau khi triển khai thành công bằng Terraform và chạy Smoke Test, bạn 
 **Không bấm Delete sau khi Poll:** Chỉ xem nội dung bản tin rồi đóng cửa sổ. Việc bấm **Delete** sẽ xóa mất dữ liệu mẫu đang chờ tầng Silver ETL (Thành viên 2) tiêu thụ.
 {{% /notice %}}
 
-![SQS Sample Message](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/08-sqs-sample-message.png)
+![SQS Sample Message](/fcj-workshop-template/images/5-Workshop/5.2-Ingestion/08-sqs-sample-message.png)
 
 ---
 
@@ -69,7 +69,7 @@ Sau khi triển khai thành công bằng Terraform và chạy Smoke Test, bạn 
 1. Truy cập **Amazon CloudWatch → Alarms → All alarms**.
 2. Mở **urban-aqi-ingestion-dlq-alarm** và xác nhận trạng thái là **OK** (ngưỡng cảnh báo `ApproximateNumberOfMessagesVisible >= 1` trong 1 chu kỳ 5 phút, xử lý thiếu dữ liệu notBreaching).
 
-![CloudWatch Alarm](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/09-cloudwatch-alarm.png)
+![CloudWatch Alarm](/fcj-workshop-template/images/5-Workshop/5.2-Ingestion/09-cloudwatch-alarm.png)
 
 ---
 

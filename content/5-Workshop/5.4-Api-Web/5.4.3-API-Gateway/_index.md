@@ -32,7 +32,7 @@ pre: " <b> 5.4.3. </b> "
    * **Access-Control-Allow-Headers:** Content-Type,X-Amz-Date,Authorization,X-Api-Key,X-Amz-Security-Token
    * Click **Save**.
 
-![API Gateway urban-aqi-public-api GET /aqi Resource](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/api-gateway-public-api.png)
+![API Gateway urban-aqi-public-api GET /aqi Resource](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/api-gateway-public-api.png)
 
 ## 3. Deploy to Stage prod & Configure Throttling
 

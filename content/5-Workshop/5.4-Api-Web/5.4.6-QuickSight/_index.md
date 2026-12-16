@@ -32,7 +32,7 @@ To preserve region restrictions and all budget guardrails (BudgetsSpendLimitDeny
    * **After:** `"quicksight:*",`
 4. Save changes so QuickSight subscription management works via us-east-1 without relaxing region locks on compute or storage services.
 
-![AWS Organizations SCP Policy with quicksight:* Allowed in UsEast1Partitional](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/quicksight-scp-policy.png)
+![AWS Organizations SCP Policy with quicksight:* Allowed in UsEast1Partitional](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/quicksight-scp-policy.png)
 
 ---
 
@@ -138,7 +138,7 @@ On the **Member Account** under **IAM → Users → tv4-quoc**, attach inline po
 }
 ```
 
-![IAM Inline Policy TV4QuickSightAthenaPolicy for tv4-quoc](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/quicksight-tv4-iam-policy.png)
+![IAM Inline Policy TV4QuickSightAthenaPolicy for tv4-quoc](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/quicksight-tv4-iam-policy.png)
 
 ### 5.2. Control Seats & Roles in Manage users
 
@@ -146,7 +146,7 @@ To avoid Pro subscription charges (Admin Pro / Author Pro), the QuickSight accou
 1. Account administrator (`AccountFullAccessRole/...`): downgraded from Admin Pro to standard **Admin**.
 2. Member 4 (tv4-quoc): assigned standard **Author**, sufficient to build Athena datasets and publish the 4 BI dashboard charts without adding Reader or Pro seats.
 
-![QuickSight Manage Users Showing 2 Standard Non-Pro Accounts](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/quicksight-manage-users.png)
+![QuickSight Manage Users Showing 2 Standard Non-Pro Accounts](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/quicksight-manage-users.png)
 
 ---
 
@@ -160,4 +160,4 @@ To prevent unintended BI capacity or AI add-on charges during the Free Trial, fi
 4. **Amazon Q permissions:** Disabled all 3 toggles (**Personalized responses**, **Dashboard & visual indexing**, and **Dashboard Q&A**) and created zero Q Topics.
 5. **Billing Monitoring & End-of-Internship Clean-up Plan:** Monitored **Billing and Cost Management → Bills** and **AWS Budgets** on the Management Account. Once final grading and demo recordings wrap up at the end of December (before the 30-day Free Trial expires), the account admin turns off **Account termination protection** under **QuickSight → Manage account → Account settings** and runs **Unsubscribe** to terminate the BI subscription cleanly.
 
-![QuickSight SPICE Capacity Usage Within 10 GB Free Bundled Limit](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/quicksight-spice-capacity.png)
+![QuickSight SPICE Capacity Usage Within 10 GB Free Bundled Limit](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/quicksight-spice-capacity.png)

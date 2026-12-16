@@ -120,4 +120,4 @@ aws s3 ls $BRONZE_URI --recursive --summarize --region ap-southeast-2 | Select-O
 
 Kết quả mong đợi hiển thị **Total Objects: 9858** (~59,5 MiB). Bạn có thể đối chiếu trên AWS S3 Console như hình minh họa bên dưới:
 
-![S3 Bronze Objects](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/01-s3-bronze-objects.png)
+![S3 Bronze Objects](/fcj-workshop-template/images/5-Workshop/5.2-Ingestion/01-s3-bronze-objects.png)

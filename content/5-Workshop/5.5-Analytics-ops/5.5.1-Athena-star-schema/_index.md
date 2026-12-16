@@ -14,7 +14,7 @@ Amazon Athena queries Parquet files directly on Amazon S3 without storing data i
 2. Navigate to **Amazon Athena → Query editor → Settings → Manage**.
 3. Set **Location of query result** to s3://urban-aqi-weather-lakehouse-<AWS_ACCOUNT_ID>/athena-results/ and click **Save**.
 
-![Amazon Athena query result location settings](/fcj-workshop-tempplate/images/5-Workshop/5.5-Analytics-ops/01-athena-settings.png)
+![Amazon Athena query result location settings](/fcj-workshop-template/images/5-Workshop/5.5-Analytics-ops/01-athena-settings.png)
 
 ## 2. Create the Database and Source External Tables
 
@@ -33,7 +33,7 @@ Amazon Athena queries Parquet files directly on Amazon S3 without storing data i
 **Parquet Schema Mapping Note (HIVE_BAD_DATA Prevention):** When daily air quality and weather summaries are combined via an outer join in Python/Pandas, dates without weather observations cause **weather_observation_count** to be stored as DOUBLE while **aqi_observation_count** remains BIGINT. Explicitly matching both types in the Athena External Table definition ensures stable Parquet reads without HIVE_BAD_DATA errors.
 {{% /notice %}}
 
-![Athena database urban_aqi_lakehouse and created tables](/fcj-workshop-tempplate/images/5-Workshop/5.5-Analytics-ops/01b-athena-tables.png)
+![Athena database urban_aqi_lakehouse and created tables](/fcj-workshop-template/images/5-Workshop/5.5-Analytics-ops/01b-athena-tables.png)
 
 ## 3. Build the Physical Gold Star Schema (5 Dim, 3 Fact)
 
@@ -43,7 +43,7 @@ Amazon Athena queries Parquet files directly on Amazon S3 without storing data i
 
 Clean Silver data spans 3 distinct granularities (hourly per sensor, 24h-validated daily per pollutant, and daily per city) and 2 different units (physical µg/m³ concentration vs. AQI index), so it cannot be merged into a single flat table. We materialize 8 physical **Snappy-compressed Parquet** tables at s3://urban-aqi-weather-lakehouse-<AWS_ACCOUNT_ID>/gold/star_schema/, keeping a clean storage boundary that never overwrites Part 2 outputs.
 
-![Gold Star Schema ERD (5 Dim + 3 Fact)](/fcj-workshop-tempplate/images/2-Proposal/gold-star-schema.png)
+![Gold Star Schema ERD (5 Dim + 3 Fact)](/fcj-workshop-template/images/2-Proposal/gold-star-schema.png)
 
 1. Run the 5 **Dimension** CTAS queries in 04-analytics-ops/athena/02_build_gold_star_schema.sql first:
    * **dim_city:** 5 Vietnamese cities (Hanoi, Ho Chi Minh City, Da Nang, Hai Phong, Can Tho) with Vietnamese/English names, North/Central/South region, and center coordinates.
@@ -57,6 +57,6 @@ Clean Silver data spans 3 distinct granularities (hourly per sensor, 24h-validat
    * **fact_daily_city_summary:** Daily 5-city summary (12+ rows) linked with city, date, and AQI category keys.
 3. Run the row-count verification query across all 8 Gold tables and inspect the materialized Parquet folders on S3.
 
-![Row counts across all 8 Gold Star Schema tables in Athena](/fcj-workshop-tempplate/images/5-Workshop/5.5-Analytics-ops/02-athena-star-schema-counts.png)
+![Row counts across all 8 Gold Star Schema tables in Athena](/fcj-workshop-template/images/5-Workshop/5.5-Analytics-ops/02-athena-star-schema-counts.png)
 
-![Materialized Parquet folders under s3://.../gold/star_schema/](/fcj-workshop-tempplate/images/5-Workshop/5.5-Analytics-ops/03-s3-gold-star-schema.png)
+![Materialized Parquet folders under s3://.../gold/star_schema/](/fcj-workshop-template/images/5-Workshop/5.5-Analytics-ops/03-s3-gold-star-schema.png)

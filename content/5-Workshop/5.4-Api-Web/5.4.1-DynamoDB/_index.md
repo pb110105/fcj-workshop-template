@@ -17,7 +17,7 @@ pre: " <b> 5.4.1. </b> "
    * **Table settings:** Select **Customize settings** → **Table class:** DynamoDB Standard → **Read/write capacity settings:** **On-demand** *(important: On-Demand avoids provisioned capacity charges and fits within Always Free limits for low-volume reads/writes)*.
 4. Leave the remaining options at defaults and click **Create table**. Wait until status becomes **Active**.
 
-![DynamoDB Table aqi_city Settings in ap-southeast-2](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/dynamodb-aqi-city.png)
+![DynamoDB Table aqi_city Settings in ap-southeast-2](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/dynamodb-aqi-city.png)
 
 ---
 

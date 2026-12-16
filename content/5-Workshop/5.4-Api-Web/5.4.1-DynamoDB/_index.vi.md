@@ -17,7 +17,7 @@ pre: " <b> 5.4.1. </b> "
    * **Table settings:** Chọn **Customize settings** → **Table class:** DynamoDB Standard → **Read/write capacity settings:** chọn **On-demand** *(quan trọng: dùng On-Demand để tính phí theo lượt đọc/ghi thực tế và nằm gọn trong Always Free, tránh quên giới hạn Provisioned)*.
 4. Các tùy chọn còn lại giữ mặc định → bấm **Create table** và chờ trạng thái chuyển sang **Active**.
 
-![Bảng DynamoDB aqi_city tại Region ap-southeast-2](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/dynamodb-aqi-city.png)
+![Bảng DynamoDB aqi_city tại Region ap-southeast-2](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/dynamodb-aqi-city.png)
 
 ---
 

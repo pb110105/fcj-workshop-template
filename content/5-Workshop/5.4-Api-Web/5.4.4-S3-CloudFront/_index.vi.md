@@ -34,7 +34,7 @@ Mở trình duyệt vào http://localhost:8080 để kiểm tra thẻ KPI đổi
 3. Giữ nguyên **tích chọn Block all public access** — toàn bộ file Web được bảo vệ riêng tư, chỉ cấp quyền cho CloudFront thông qua OAC.
 4. Bấm **Create bucket**, sau đó tải cả 4 file (`index.html`, `styles.css`, `app.js`, `config.js`) lên thư mục gốc của bucket.
 
-![S3 Bucket urban-aqi-web lưu trữ giao diện Web tĩnh](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/s3-web-bucket.png)
+![S3 Bucket urban-aqi-web lưu trữ giao diện Web tĩnh](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/s3-web-bucket.png)
 
 ---
 
@@ -50,6 +50,6 @@ Mở trình duyệt vào http://localhost:8080 để kiểm tra thẻ KPI đổi
 6. **Settings:** nhập chính xác **Default root object** là **`index.html`** *(tránh lỗi AccessDenied XML khi truy cập tên miền gốc)*.
 7. Bấm **Create distribution**, sau đó bấm **Copy policy** trên thanh thông báo của CloudFront và dán vào **S3 Bucket → Permissions → Bucket policy** để cấp quyền cho OAC đọc file tĩnh.
 
-![CloudFront Distribution urban-aqi-web sử dụng OAC](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/cloudfront-distribution.png)
+![CloudFront Distribution urban-aqi-web sử dụng OAC](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/cloudfront-distribution.png)
 
 > **Lưu ý khi cập nhật Web & siết CORS:** Sau khi sửa HTML/JS/CSS và upload đè lên S3, vào **CloudFront → Distribution → Invalidations → Create invalidation** nhập `/*` để xóa cache ngay lập tức. Đồng thời có thể đổi CORS_ALLOW_ORIGIN trên Lambda và API Gateway thành đúng domain `https://<distribution>.cloudfront.net` nếu muốn giới hạn nguồn gọi API.

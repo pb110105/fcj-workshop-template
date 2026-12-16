@@ -29,15 +29,15 @@ Sau khi Thành viên 1 (Ingestion) và Thành viên 2 (ETL Worker) kết nối d
 * **Thời gian xử lý Query Lambda:** **14.18 ms** (đạt mục tiêu `< 50 ms`), tổng thời gian tải trang hoàn chỉnh **208 ms**.
 * **Thẻ KPI AQI & Thời tiết hiện tại:** Hiển thị mức cảnh báo theo chuẩn US EPA (117 - Kém tại Hà Nội lúc 06:29 15-12, đồng bộ hệ thống lúc 09:51 15-12), khuyến nghị sức khỏe, các chỉ số thành phần an toàn khi thiếu cảm biến (--) và 6 thông số khí tượng từ Open-Meteo (17.1 °C, độ ẩm 86%, gió 9.4 km/h).
 
-![Giao diện Web Live - Chỉ số AQI hiện tại và Thời tiết](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/website-1-kpi.png)
+![Giao diện Web Live - Chỉ số AQI hiện tại và Thời tiết](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/website-1-kpi.png)
 
 * **Biểu đồ diễn biến AQI 24 giờ gần nhất (Chart.js):** Vẽ đường xu hướng 24 mốc giờ (UTC+7) với điểm dữ liệu tô màu theo đúng 6 mức US EPA và tooltip tương tác khi di chuột.
 
-![Giao diện Web Live - Biểu đồ diễn biến AQI 24 giờ](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/website-2-chart24h.png)
+![Giao diện Web Live - Biểu đồ diễn biến AQI 24 giờ](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/website-2-chart24h.png)
 
 * **Bảng so sánh nhanh 5 đô thị & Thang đo US EPA:** Cho phép so sánh song song Hà Nội, TP. Hồ Chí Minh, Đà Nẵng, Hải Phòng, Cần Thơ và bấm chọn từng dòng để xem biểu đồ chi tiết.
 
-![Giao diện Web Live - Bảng so sánh 5 thành phố và Thang đo US EPA](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/website-3-comparison.png)
+![Giao diện Web Live - Bảng so sánh 5 thành phố và Thang đo US EPA](/fcj-workshop-template/images/5-Workshop/5.4-Api-Web/website-3-comparison.png)
 
 ---
 
