@@ -28,9 +28,9 @@ During the First Cloud AI Journey internship, participation in three technology 
 
 **Event Name:** FCAJ Community Day
 
-**Date:** To be updated
+**Date:** October 31, 2026
 
-**Location:** To be updated
+**Location:** Bitexco Financial Tower, Ho Chi Minh City
 
 **Role:** Attendee
 
@@ -44,9 +44,9 @@ During the First Cloud AI Journey internship, participation in three technology 
 
 **Event Name:** AWS Student Community Day Viet Nam 2026
 
-**Date:** To be updated
+**Date:** November 21, 2026
 
-**Location:** To be updated
+**Location:** Bitexco Financial Tower, Ho Chi Minh City
 
 **Role:** Attendee
 

@@ -28,9 +28,9 @@ Trong quá trình tham gia chương trình First Cloud AI Journey, mình đã th
 
 **Tên sự kiện:** FCAJ Community Day
 
-**Ngày tổ chức:** Đang cập nhật
+**Ngày tổ chức:** 31/10/2026
 
-**Địa điểm:** Đang cập nhật
+**Địa điểm:** Bitexco Financial Tower, TP. Hồ Chí Minhv
 
 **Vai trò:** Người tham dự
 
@@ -44,9 +44,9 @@ Trong quá trình tham gia chương trình First Cloud AI Journey, mình đã th
 
 **Tên sự kiện:** AWS Student Community Day Viet Nam 2026
 
-**Ngày tổ chức:** Đang cập nhật
+**Ngày tổ chức:** 21/11/2026
 
-**Địa điểm:** Đang cập nhật
+**Địa điểm:** Bitexco Financial Tower, TP. Hồ Chí Minh
 
 **Vai trò:** Người tham dự
 
