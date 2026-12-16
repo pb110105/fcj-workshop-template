@@ -8,7 +8,7 @@ pre: " <b> 5.5. </b> "
 
 After historical data (2024–2026) and hourly streams are cleaned, validated, and stored as Parquet files on Amazon S3 in the previous sections, Part 4 covers the analytics, BI, and operational monitoring flow shown below:
 
-![Part 4 Architecture: S3 Lakehouse, Athena, QuickSight, CloudWatch & AWS Budgets](/images/5-Workshop/5.5-Analytics-ops/00-part4-architecture.png)
+![Part 4 Architecture: S3 Lakehouse, Athena, QuickSight, CloudWatch & AWS Budgets](/fcj-workshop-template/images/5-Workshop/5.5-Analytics-ops/00-part4-architecture.png)
 
 This section covers three sub-parts:
 

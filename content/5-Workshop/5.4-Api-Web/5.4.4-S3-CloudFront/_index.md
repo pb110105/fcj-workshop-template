@@ -34,7 +34,7 @@ Open http://localhost:8080 to verify KPI card colors, safe -- rendering for null
 3. Keep **Block all public access enabled** — files are served exclusively through CloudFront OAC.
 4. Click **Create bucket**, then upload the 4 frontend files (`index.html`, `styles.css`, `app.js`, `config.js`) into the bucket root.
 
-![Private S3 Bucket urban-aqi-web Hosting Frontend Assets](/images/5-Workshop/5.4-Api-Web/s3-web-bucket.png)
+![Private S3 Bucket urban-aqi-web Hosting Frontend Assets](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/s3-web-bucket.png)
 
 ---
 
@@ -50,6 +50,6 @@ Open http://localhost:8080 to verify KPI card colors, safe -- rendering for null
 6. **Settings:** Set **Default root object** to **`index.html`** *(prevents AccessDenied XML errors at the root URL)*.
 7. Click **Create distribution**, then click **Copy policy** from the CloudFront banner and paste it into **S3 Bucket → Permissions → Bucket policy** so CloudFront OAC can read from the private S3 bucket.
 
-![CloudFront Distribution urban-aqi-web with OAC](/images/5-Workshop/5.4-Api-Web/cloudfront-distribution.png)
+![CloudFront Distribution urban-aqi-web with OAC](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/cloudfront-distribution.png)
 
 > **Updating frontend files later:** Because CloudFront caches static assets at edge locations, run **CloudFront → Distribution → Invalidations → Create invalidation** with path `/*` whenever you re-upload updated HTML/JS/CSS to S3. You may also tighten CORS_ALLOW_ORIGIN on urban-aqi-query-lambda and API Gateway to your exact `https://<distribution>.cloudfront.net` origin.

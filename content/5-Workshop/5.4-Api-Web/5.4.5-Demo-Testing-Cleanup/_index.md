@@ -29,15 +29,15 @@ Once Member 1 (Ingestion) and Member 2 (ETL Worker) connected to aqi_city, the t
 * **Measured Query Lambda execution time:** **14.18 ms** (well below our `< 50 ms` target), with **208 ms** total end-to-end load time.
 * **Live KPI & Weather Panel:** Displays US EPA AQI status (117 - Kém in Hanoi at 06:29 15-12, updated_at: 09:51 15-12), health recommendations, null-safe pollutant cards (-- when a station lacks a sensor), and Open-Meteo meteorological metrics (17.1 °C, 86% humidity, 9.4 km/h wind).
 
-![Live Web Dashboard - Current AQI KPI and Weather](/images/5-Workshop/5.4-Api-Web/website-1-kpi.png)
+![Live Web Dashboard - Current AQI KPI and Weather](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/website-1-kpi.png)
 
 * **24-Hour AQI Trend Chart (Chart.js):** Plots 24 hourly timestamps in UTC+7 with color-coded points matching US EPA categories and interactive hover tooltips.
 
-![Live Web Dashboard - 24-Hour AQI Trend Chart](/images/5-Workshop/5.4-Api-Web/website-2-chart24h.png)
+![Live Web Dashboard - 24-Hour AQI Trend Chart](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/website-2-chart24h.png)
 
 * **5-City Comparison Table & US EPA Legend:** Lets residents compare Hanoi, Ho Chi Minh City, Da Nang, Hai Phong, and Can Tho side by side and click any row to inspect its 24-hour chart.
 
-![Live Web Dashboard - 5-City Comparison and US EPA Scale](/images/5-Workshop/5.4-Api-Web/website-3-comparison.png)
+![Live Web Dashboard - 5-City Comparison and US EPA Scale](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/website-3-comparison.png)
 
 ---
 

@@ -34,7 +34,7 @@ pre: " <b> 5.4.2. </b> "
 
 6. Bấm **Next**, đặt tên policy là **ReadAqiCityTablePolicy** → bấm **Create policy**.
 
-![IAM Role urban-aqi-query-lambda-role với quyền tối thiểu](/images/5-Workshop/5.4-Api-Web/iam-query-lambda-role.png)
+![IAM Role urban-aqi-query-lambda-role với quyền tối thiểu](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/iam-query-lambda-role.png)
 
 ---
 
@@ -97,4 +97,4 @@ Tạo 2 Test event trong tab **Test** của Lambda:
    ```
    Xác nhận trả về statusCode: 200 với mảng cities đủ 5 thành phố.
 
-![Tổng quan hàm Lambda urban-aqi-query-lambda](/images/5-Workshop/5.4-Api-Web/urban-aqi-query-lambda.png)
+![Tổng quan hàm Lambda urban-aqi-query-lambda](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/urban-aqi-query-lambda.png)

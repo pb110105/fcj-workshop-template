@@ -27,8 +27,8 @@ Amazon CloudWatch là dịch vụ giám sát tập trung (Metrics, Logs, Alarms,
 
 Kiểm tra Dashboard trên cả 2 khung thời gian **12 giờ (12h)** và **1 ngày (1d)** theo giờ Việt Nam xác nhận toàn bộ 4 hàm Lambda chạy ổn định không phát sinh lỗi (**Errors = 0**), cảnh báo hàng đợi lỗi ở trạng thái an toàn (**OK**), cổng REST API và DynamoDB phản hồi bình thường.
 
-![CloudWatch Dashboard urban-aqi-pj-dashboard — khung 12 giờ (UTC+07:00)](/images/5-Workshop/5.5-Analytics-ops/07-cloudwatch-dashboard-12h.png)
+![CloudWatch Dashboard urban-aqi-pj-dashboard — khung 12 giờ (UTC+07:00)](/fcj-workshop-template/images/5-Workshop/5.5-Analytics-ops/07-cloudwatch-dashboard-12h.png)
 
-![CloudWatch Dashboard urban-aqi-pj-dashboard — khung 1 ngày (UTC+07:00)](/images/5-Workshop/5.5-Analytics-ops/07b-cloudwatch-dashboard-1d.png)
+![CloudWatch Dashboard urban-aqi-pj-dashboard — khung 1 ngày (UTC+07:00)](/fcj-workshop-template/images/5-Workshop/5.5-Analytics-ops/07b-cloudwatch-dashboard-1d.png)
 
 *Lưu ý: Cảnh báo hàng đợi lỗi `urban-aqi-ingestion-dlq-alarm` đã được triển khai bằng Terraform ở Mục 5.2.3, và các lớp kiểm soát ngân sách (AWS Budgets & FinOps) được quản trị tập trung trên Management Account ở Mục 5.4.6.*

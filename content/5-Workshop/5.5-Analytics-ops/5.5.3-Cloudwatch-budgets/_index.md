@@ -27,8 +27,8 @@ The 9 panels are organized into 3 clean rows:
 
 Inspecting the dashboard across both **12-hour (12h)** and **1-day (1d)** windows in Vietnam time confirms all 4 Lambda functions operate stably with zero errors (**Errors = 0**), the DLQ alarm remains **OK**, and both API Gateway and DynamoDB respond normally.
 
-![CloudWatch Dashboard urban-aqi-pj-dashboard — 12-hour view (UTC+07:00)](/images/5-Workshop/5.5-Analytics-ops/07-cloudwatch-dashboard-12h.png)
+![CloudWatch Dashboard urban-aqi-pj-dashboard — 12-hour view (UTC+07:00)](/fcj-workshop-template/images/5-Workshop/5.5-Analytics-ops/07-cloudwatch-dashboard-12h.png)
 
-![CloudWatch Dashboard urban-aqi-pj-dashboard — 1-day view (UTC+07:00)](/images/5-Workshop/5.5-Analytics-ops/07b-cloudwatch-dashboard-1d.png)
+![CloudWatch Dashboard urban-aqi-pj-dashboard — 1-day view (UTC+07:00)](/fcj-workshop-template/images/5-Workshop/5.5-Analytics-ops/07b-cloudwatch-dashboard-1d.png)
 
 *Note: The dead-letter queue alarm (`urban-aqi-ingestion-dlq-alarm`) is provisioned via Terraform in Section 5.2.3, and cost guardrails (AWS Budgets & FinOps) are centrally managed on the Management Account in Section 5.4.6.*

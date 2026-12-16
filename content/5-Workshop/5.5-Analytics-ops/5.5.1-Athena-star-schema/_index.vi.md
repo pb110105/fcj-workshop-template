@@ -14,7 +14,7 @@ Amazon Athena đọc trực tiếp các tệp Parquet trên Amazon S3 nhưng c�
 2. Truy cập **Amazon Athena → Query editor → Settings → Manage**.
 3. Nhập s3://urban-aqi-weather-lakehouse-<AWS_ACCOUNT_ID>/athena-results/ vào ô **Location of query result** và bấm **Save**.
 
-![Cấu hình Query result location trên Amazon Athena](/images/5-Workshop/5.5-Analytics-ops/01-athena-settings.png)
+![Cấu hình Query result location trên Amazon Athena](/fcj-workshop-tempplate/images/5-Workshop/5.5-Analytics-ops/01-athena-settings.png)
 
 ## 2. Khởi tạo cơ sở dữ liệu và 4 bảng External Table nguồn
 
@@ -33,7 +33,7 @@ Amazon Athena đọc trực tiếp các tệp Parquet trên Amazon S3 nhưng c�
 **Lưu ý đồng bộ kiểu dữ liệu Parquet (tránh lỗi HIVE_BAD_DATA):** Khi tổng hợp dữ liệu không khí và thời tiết theo ngày bằng phép ghép outer join trong Python/Pandas, nếu xuất hiện ngày chưa có dữ liệu thời tiết đi kèm, cột **weather_observation_count** sẽ tự động được lưu ở kiểu số thực (DOUBLE) trong khi cột **aqi_observation_count** giữ nguyên số nguyên lớn (BIGINT). Khai báo ánh xạ khớp chính xác hai kiểu dữ liệu này giúp Athena đọc ổn định, không phát sinh lỗi HIVE_BAD_DATA.
 {{% /notice %}}
 
-![Database urban_aqi_lakehouse và danh sách bảng đã tạo trên Athena](/images/5-Workshop/5.5-Analytics-ops/01b-athena-tables.png)
+![Database urban_aqi_lakehouse và danh sách bảng đã tạo trên Athena](/fcj-workshop-tempplate/images/5-Workshop/5.5-Analytics-ops/01b-athena-tables.png)
 
 ## 3. Xây dựng vật lý 8 bảng Gold Star Schema (5 Dim, 3 Fact)
 
@@ -43,7 +43,7 @@ Amazon Athena đọc trực tiếp các tệp Parquet trên Amazon S3 nhưng c�
 
 Dữ liệu sạch ở tầng Bạc (Silver) có 3 mức độ chi tiết khác nhau (từng giờ mỗi cảm biến; từng ngày đủ 24h mỗi loại bụi; từng ngày mỗi thành phố) và 2 đơn vị đo khác nhau (nồng độ µg/m³ lịch sử vs. chỉ số AQI hằng giờ) nên không thể gộp chung vào một bảng phẳng. Ta vật lý hóa 8 bảng dạng **Parquet nén Snappy** tại s3://urban-aqi-weather-lakehouse-<AWS_ACCOUNT_ID>/gold/star_schema/, tách biệt hoàn toàn để không ghi đè dữ liệu của Phần 2.
 
-![Mô hình dữ liệu Gold Star Schema (5 Dim + 3 Fact)](/images/2-Proposal/gold-star-schema.png)
+![Mô hình dữ liệu Gold Star Schema (5 Dim + 3 Fact)](/fcj-workshop-tempplate/images/2-Proposal/gold-star-schema.png)
 
 1. Chạy trước 5 câu lệnh tạo bảng chiều (**Dimension**) trong 04-analytics-ops/athena/02_build_gold_star_schema.sql:
    * **dim_city:** 5 thành phố lớn (Hà Nội, TP. Hồ Chí Minh, Đà Nẵng, Hải Phòng, Cần Thơ) kèm tên tiếng Việt/tiếng Anh, phân vùng Bắc – Trung – Nam và tọa độ trung tâm.
@@ -57,6 +57,6 @@ Dữ liệu sạch ở tầng Bạc (Silver) có 3 mức độ chi tiết khác 
    * **fact_daily_city_summary:** Tổng hợp chất lượng không khí hằng ngày của 5 thành phố (12+ dòng) gắn đủ khóa nối thành phố, ngày và mức AQI.
 3. Chạy câu truy vấn kiểm tra số dòng 8 bảng trên Athena và kiểm tra 8 thư mục Parquet vừa tạo trên S3.
 
-![Kết quả kiểm tra 8 bảng Gold Star Schema trên Athena](/images/5-Workshop/5.5-Analytics-ops/02-athena-star-schema-counts.png)
+![Kết quả kiểm tra 8 bảng Gold Star Schema trên Athena](/fcj-workshop-tempplate/images/5-Workshop/5.5-Analytics-ops/02-athena-star-schema-counts.png)
 
-![8 thư mục Parquet lưu vật lý tại s3://.../gold/star_schema/](/images/5-Workshop/5.5-Analytics-ops/03-s3-gold-star-schema.png)
+![8 thư mục Parquet lưu vật lý tại s3://.../gold/star_schema/](/fcj-workshop-tempplate/images/5-Workshop/5.5-Analytics-ops/03-s3-gold-star-schema.png)

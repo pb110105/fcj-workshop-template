@@ -32,7 +32,7 @@ pre: " <b> 5.4.3. </b> "
    * **Access-Control-Allow-Headers:** Content-Type,X-Amz-Date,Authorization,X-Api-Key,X-Amz-Security-Token
    * Bấm **Save**.
 
-![API Gateway urban-aqi-public-api với method GET /aqi](/images/5-Workshop/5.4-Api-Web/api-gateway-public-api.png)
+![API Gateway urban-aqi-public-api với method GET /aqi](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/api-gateway-public-api.png)
 
 ## 3. Deploy lên Stage prod và Cấu hình Throttling
 

@@ -120,4 +120,4 @@ aws s3 ls $BRONZE_URI --recursive --summarize --region ap-southeast-2 | Select-O
 
 The output should report **Total Objects: 9858** (~59.5 MiB), matching the AWS S3 Console view below:
 
-![S3 Bronze Objects](/images/2-Ingestion/01-s3-bronze-objects.png)
+![S3 Bronze Objects](/fcj-workshop-tempplate/images/2-Ingestion/01-s3-bronze-objects.png)

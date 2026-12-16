@@ -59,7 +59,7 @@ Tạo trước một nhóm quyền giúp cả 4 thành viên không bị lỗi `
 
 Truy cập **IAM → Users** và xác nhận cả 4 tài khoản thành viên (`tv1-hai`, `tv2-bao`, `tv3-hoang`, `tv4-quoc`) đã xuất hiện trong danh sách với **`Groups = 1`** (thuộc nhóm `FCAJ-Lakehouse-Team`), bên cạnh tài khoản `admin-setup` ban đầu.
 
-![Danh sách IAM Users đã cấu hình](/images/5.1-Preparation/01-iam-users.jpg)
+![Danh sách IAM Users đã cấu hình](/fcj-workshop-template/images/5.1-Preparation/01-iam-users.jpg)
 
 {{% notice warning %}}
 **Lưu ý bảo mật (Credential Hygiene):**

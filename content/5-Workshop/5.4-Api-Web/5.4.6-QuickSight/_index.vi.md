@@ -32,7 +32,7 @@ Khi kích hoạt **Amazon QuickSight (AWS Quick)** để **Thành viên 4 (tv4-q
    * **Sau khi sửa:** `"quicksight:*",`
 4. Lưu thay đổi để mở quyền đăng ký/hủy QuickSight qua control-plane us-east-1 mà không ảnh hưởng tới giới hạn vùng của các dịch vụ tính toán hay lưu trữ.
 
-![SCP Policy AdvancedModeRegionRestrictionSecurityControlPolicy đã mở quicksight:*](/images/5-Workshop/5.4-Api-Web/quicksight-scp-policy.png)
+![SCP Policy AdvancedModeRegionRestrictionSecurityControlPolicy đã mở quicksight:*](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/quicksight-scp-policy.png)
 
 ---
 
@@ -138,7 +138,7 @@ Trên **Member Account**, vào **IAM → Users → tv4-quoc**, gắn Inline Poli
 }
 ```
 
-![Inline Policy TV4QuickSightAthenaPolicy đã gắn cho IAM User tv4-quoc](/images/5-Workshop/5.4-Api-Web/quicksight-tv4-iam-policy.png)
+![Inline Policy TV4QuickSightAthenaPolicy đã gắn cho IAM User tv4-quoc](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/quicksight-tv4-iam-policy.png)
 
 ### 5.2. Kiểm soát danh sách người dùng (Manage users)
 
@@ -146,7 +146,7 @@ Trên **Member Account**, vào **IAM → Users → tv4-quoc**, gắn Inline Poli
 1. Tài khoản quản trị (`AccountFullAccessRole/...`): hạ từ Admin Pro xuống **Admin** thường.
 2. Thành viên 4 (tv4-quoc): gán vai trò **Author** thường, đủ quyền tạo Dataset từ Athena và dựng Dashboard BI mà không tạo thêm Reader hay Pro user nào.
 
-![Danh sách Manage users chỉ gồm 2 tài khoản thường không dùng Pro](/images/5-Workshop/5.4-Api-Web/quicksight-manage-users.png)
+![Danh sách Manage users chỉ gồm 2 tài khoản thường không dùng Pro](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/quicksight-manage-users.png)
 
 ---
 
@@ -160,4 +160,4 @@ Trên **Member Account**, vào **IAM → Users → tv4-quoc**, gắn Inline Poli
 4. **Amazon Q permissions:** Tắt toàn bộ 3 tùy chọn (**Personalized responses**, **Dashboard & visual indexing**, **Dashboard Q&A**) và không tạo Q Topic nào.
 5. **Theo dõi hóa đơn & Kế hoạch Clean-up cuối tháng 12:** Giám sát thường xuyên tại **Billing and Cost Management → Bills** và **AWS Budgets** trên Management Account. Sau khi nhóm hoàn tất nghiệm thu vào cuối tháng 12 (trước khi hết hạn 30-day Free Trial), quản trị tài khoản sẽ tắt **Account termination protection** trong **QuickSight → Manage account → Account settings** và thực hiện **Unsubscribe** để đóng gói đăng ký an toàn.
 
-![Dung lượng SPICE capacity sử dụng 180.88 MB trong hạn mức 10 GB miễn phí](/images/5-Workshop/5.4-Api-Web/quicksight-spice-capacity.png)
+![Dung lượng SPICE capacity sử dụng 180.88 MB trong hạn mức 10 GB miễn phí](/fcj-workshop-tempplate/images/5-Workshop/5.4-Api-Web/quicksight-spice-capacity.png)

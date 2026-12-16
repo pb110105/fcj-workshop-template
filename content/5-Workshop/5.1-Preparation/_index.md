@@ -59,7 +59,7 @@ Create a shared user group upfront so all four team members have the permissions
 
 Open **IAM → Users** and confirm that all four member accounts (`tv1-hai`, `tv2-bao`, `tv3-hoang`, `tv4-quoc`) appear in the user list with **`Groups = 1`** (assigned to `FCAJ-Lakehouse-Team`), alongside the initial `admin-setup` account.
 
-![IAM Users Setup](/images/5.1-Preparation/01-iam-users.jpg)
+![IAM Users Setup](/fcj-workshop-tempplate/images/5.1-Preparation/01-iam-users.jpg)
 
 {{% notice warning %}}
 **Security & Credential Hygiene:**

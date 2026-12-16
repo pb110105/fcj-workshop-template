@@ -8,7 +8,7 @@ pre: " <b> 5.5. </b> "
 
 Sau khi dữ liệu lịch sử (2024–2026) và luồng dữ liệu hàng giờ đã được làm sạch, kiểm định và lưu thành file Parquet trên S3 ở các phần trước, Phần 4 đảm nhận luồng phân tích tầng Vàng, BI Dashboard và giám sát vận hành như sơ đồ dưới đây:
 
-![Kiến trúc Phần 4: S3 Lakehouse, Athena, QuickSight, CloudWatch & AWS Budgets](/images/5-Workshop/5.5-Analytics-ops/00-part4-architecture.png)
+![Kiến trúc Phần 4: S3 Lakehouse, Athena, QuickSight, CloudWatch & AWS Budgets](/fcj-workshop-template/images/5-Workshop/5.5-Analytics-ops/00-part4-architecture.png)
 
 Phần này gồm 3 bước chính:
 
