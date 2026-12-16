@@ -115,6 +115,6 @@ I recognized that community participation can support independent learning by pr
 
 ### Photos from the Event
 
-![Check-in in FCAJ Community Day](/images/4-Events/4.3-event3/event3.jpg)
+![Check-in in FCAJ Community Day](/fcj-workshop-template/images/4-Events/4.3-event3/event3.jpg)
 
 > The event gave me more motivation to continue learning AWS and take a more active approach to understanding security for my project.

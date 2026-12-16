@@ -115,6 +115,6 @@ Tôi nhận thấy việc tham gia cộng đồng có thể hỗ trợ quá trì
 
 ### Một số hình ảnh khi tham gia sự kiện
 
-![Check-in tại FCAJ Community Day](/images/4-Events/4.3-event3/event3.jpg)
+![Check-in tại FCAJ Community Day](/fcj-workshop-template/images/4-Events/4.3-event3/event3.jpg)
 
 > Sự kiện giúp tôi có thêm động lực tiếp tục học AWS và chủ động hơn trong việc tìm hiểu bảo mật cho project của mình.

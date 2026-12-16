@@ -1,42 +1,55 @@
 ---
-title: "Các events đã tham gia"
-date: 2024-01-01
+title: "Các sự kiện đã tham gia"
+date: 2026-12-16
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
 ---
 
-> Trong phần này, các bạn cần liệt kê và mô tả chi tiết các sự kiện (event) mà mình đã tham gia trong suốt quá trình thực tập hoặc làm việc. 
->
-> Mỗi sự kiện nên được trình bày theo định dạng Event 1, Event 2, Event 3…, kèm theo các thông tin:
-> * Tên sự kiện
-> * Thời gian tổ chức
-> * Địa điểm (nếu có)
-> * Vai trò của bạn trong sự kiện (người tham dự, hỗ trợ tổ chức, diễn giả, v.v.)
-> * Mô tả ngắn gọn nội dung và hoạt động chính trong sự kiện
-> * Kết quả hoặc giá trị đạt được (bài học, kỹ năng mới, đóng góp cho nhóm/dự án)
-> * Việc liệt kê này giúp thể hiện rõ sự tham gia thực tế của bạn, cũng như các kỹ năng mềm và kinh nghiệm bạn đã tích lũy qua từng sự kiện.
+Trong quá trình tham gia chương trình First Cloud AI Journey, mình đã tham dự ba sự kiện công nghệ. Các sự kiện mang đến cơ hội tìm hiểu về AWS, điện toán đám mây và trí tuệ nhân tạo, đồng thời kết nối và học hỏi từ cộng đồng.
 
+### [Sự kiện 1 – Fireside Chat with Dr. Werner](4.1-Event1/)
 
-Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là một trải nghiệm đáng nhớ với những kiến thức mới, hay và bổ ích, cùng với đó là nhứng món quà và những khoảnh khắc rất tuyệt vời.
+**Tên sự kiện:** Fireside Chat with Dr. Werner
 
-### [Event 1](4.1-Event1/)
-&emsp;**Tên sự kiện:** GenAI-powered App-DB Modernization workshop
+**Ngày tổ chức:** 02/10/2026
 
-&emsp;**Thời gian:** 09:00 ngày 13/08/2025
+**Địa điểm:** Bitexco Financial Tower, TP. Hồ Chí Minh
 
-&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+**Vai trò:** Người tham dự
 
-&emsp;**Vai trò trong sự kiện:** Người tham dự 
+**Nội dung chính:** Buổi giao lưu với Dr. Werner Vogels về điện toán đám mây, AI, đổi mới công nghệ và kinh nghiệm xây dựng hệ thống quy mô lớn.
 
+**Giá trị nhận được:** Có thêm góc nhìn về thiết kế và vận hành hệ thống, từ đó xem xét trách nhiệm của từng thành phần, cách xử lý lỗi và giám sát trong dự án Serverless Urban AQI & Weather Data Lakehouse.
 
+---
 
-### [Event 2](4.2-Event2/)
-&emsp;**Tên sự kiện:** GenAI-powered App-DB Modernization workshop
+### [Sự kiện 2 – FCAJ Community Day](4.2-Event2/)
 
-&emsp;**Thời gian:** 09:00 ngày 13/08/2025
+**Tên sự kiện:** FCAJ Community Day
 
-&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
+**Ngày tổ chức:** Đang cập nhật
 
-&emsp;**Vai trò trong sự kiện:** Người tham dự 
+**Địa điểm:** Đang cập nhật
 
+**Vai trò:** Người tham dự
+
+**Nội dung chính:** Các bài chia sẻ và trao đổi trong cộng đồng về AWS, kinh nghiệm thực hiện dự án và cơ hội học tập.
+
+**Giá trị nhận được:** Hiểu thêm về xử lý bất đồng bộ với Amazon SQS, những khó khăn khi triển khai dự án và việc theo dõi hoạt động, chi phí của hệ thống trong quá trình phát triển.
+
+---
+
+### [Sự kiện 3 – AWS Student Community Day Viet Nam 2026](4.3-Event3/)
+
+**Tên sự kiện:** AWS Student Community Day Viet Nam 2026
+
+**Ngày tổ chức:** Đang cập nhật
+
+**Địa điểm:** Đang cập nhật
+
+**Vai trò:** Người tham dự
+
+**Nội dung chính:** Được trình bày trong bài báo cáo chi tiết về sự kiện.
+
+**Giá trị nhận được:** Cảm nhận và bài học được trình bày trong bài báo cáo chi tiết về sự kiện.
