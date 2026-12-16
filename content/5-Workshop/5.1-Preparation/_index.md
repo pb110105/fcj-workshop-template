@@ -4,7 +4,7 @@ date : "2026-12-15"
 weight : 1
 chapter : false
 pre : " <b> 5.1. </b> "
-draft :false
+draft : false
 ---
 
 Before provisioning AWS resources for the **Serverless Urban Air Quality (AQI) & Weather Data Lakehouse**, the team configures a shared **IAM User Group** and individual **IAM Users** for all four members so everyone can collaborate on the same AWS account without encountering `Access Denied` errors when creating IAM roles for Lambda, EventBridge, API Gateway, or CloudFront OAC.
