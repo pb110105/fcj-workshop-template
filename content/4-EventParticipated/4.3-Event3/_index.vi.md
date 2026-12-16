@@ -97,7 +97,7 @@ Chương trình kết hợp các phiên chia sẻ với hoạt động tương t
 
 #### Nội dung quan tâm nhất
 
-Tôi quan tâm đến chủ đề bảo mật môi trường điện toán đám mây doanh nghiệp vì nội dung này có liên quan đến việc xây dựng project trên AWS.
+Mình quan tâm đến chủ đề bảo mật môi trường điện toán đám mây doanh nghiệp vì nội dung này có liên quan đến việc xây dựng project trên AWS.
 
 Từ chủ đề đó, tôi có thêm định hướng tìm hiểu về quản lý quyền truy cập, bảo vệ thông tin cấu hình và cách sử dụng tài nguyên AWS phù hợp với nhiệm vụ.
 
@@ -105,7 +105,7 @@ Từ chủ đề đó, tôi có thêm định hướng tìm hiểu về quản l
 
 Sự kiện tạo cơ hội tiếp cận các AWS Student Builder Groups tại nhiều trường đại học.
 
-Tôi nhận thấy việc tham gia cộng đồng có thể hỗ trợ quá trình tự học, giúp người học có thêm nguồn thông tin và động lực để tiếp tục thực hành.
+Mình nhận thấy việc tham gia cộng đồng có thể hỗ trợ quá trình tự học, giúp người học có thêm nguồn thông tin và động lực để tiếp tục thực hành.
 
 #### Bài học rút ra
 

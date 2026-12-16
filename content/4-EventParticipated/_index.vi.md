@@ -50,6 +50,6 @@ Trong quá trình tham gia chương trình First Cloud AI Journey, mình đã th
 
 **Vai trò:** Người tham dự
 
-**Nội dung chính:** Được trình bày trong bài báo cáo chi tiết về sự kiện.
+**Nội dung chính:** Chia sẻ về bảo mật Cloud, hoạt động của các AWS Student Builder Groups và giao lưu qua Quiz Quest, Word Quest.
 
-**Giá trị nhận được:** Cảm nhận và bài học được trình bày trong bài báo cáo chi tiết về sự kiện.
+**Giá trị nhận được:** Hiểu thêm về quản lý quyền truy cập, bảo vệ thông tin dự án và học hỏi từ cộng đồng AWS.

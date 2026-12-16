@@ -50,6 +50,6 @@ During the First Cloud AI Journey internship, participation in three technology 
 
 **Role:** Attendee
 
-**Main Activities:** Details are presented in the event report.
+**Main Activities:** Sessions on cloud security, AWS Student Builder Group activities, and interactive Quiz Quest and Word Quest games.
 
-**Value Gained:** Reflections and lessons learned are presented in the event report.
+**Value Gained:** A better understanding of access management, protecting project information, and learning from the AWS community.v
