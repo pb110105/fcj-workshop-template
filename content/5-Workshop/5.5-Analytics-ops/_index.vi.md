@@ -1,6 +1,6 @@
 ---
-title: "Phần 4: Gold Star Schema, QuickSight & Giám sát"
-date: 2024-01-01
+title: "Gold Star Schema, QuickSight & Giám sát"
+date: 2026-16
 weight: 5
 chapter: false
 pre: " <b> 5.5. </b> "
