@@ -110,9 +110,9 @@ Once `terraform apply` completes, Terraform prints the outputs:
 
 The S3 Lifecycle Rule (bronze-to-glacier-90d) and SSM Parameter Store (`/urban-aqi/aqicn-api-key`) are provisioned automatically:
 
-![S3 Lifecycle Glacier](/fcj-workshop-tempplate/images/2-Ingestion/02-s3-lifecycle-glacier.png)
+![S3 Lifecycle Glacier](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/02-s3-lifecycle-glacier.png)
 
-![SSM Parameter Store](/fcj-workshop-tempplate/images/2-Ingestion/03-ssm-parameter-store.png)
+![SSM Parameter Store](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/03-ssm-parameter-store.png)
 
 ---
 

@@ -24,7 +24,7 @@ After deploying with Terraform and running the Smoke Test, verify the live state
    - **Flexible time window:** OFF
    - **Target:** urban-aqi-ingestion-lambda (using role urban-aqi-eventbridge-scheduler-role).
 
-![EventBridge Scheduler](/fcj-workshop-tempplate/images/2-Ingestion/04-eventbridge-scheduler.png)
+![EventBridge Scheduler](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/04-eventbridge-scheduler.png)
 
 ---
 
@@ -37,12 +37,12 @@ After deploying with Terraform and running the Smoke Test, verify the live state
    - **Environment variables:** SSM_API_KEY_PARAM (`/urban-aqi/aqicn-api-key`) and SQS_QUEUE_URL
    - **Execution role:** urban-aqi-ingestion-lambda-role | **VPC:** None.
 
-![Lambda Configuration](/fcj-workshop-tempplate/fcj-workshop-tempplate/images/2-Ingestion/05-lambda-config.png)
+![Lambda Configuration](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/05-lambda-config.png)
 
 3. Open **Monitor → View CloudWatch logs** (log group `/aws/lambda/urban-aqi-ingestion-lambda`) and confirm the latest invocation logged:
    Ingestion summary: {"success": ["hanoi", "hochiminh", "danang", "haiphong", "cantho"], "failed": []}.
 
-![Lambda CloudWatch Logs](/fcj-workshop-tempplate/images/2-Ingestion/06-lambda-logs.png)
+![Lambda CloudWatch Logs](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/06-lambda-logs.png)
 
 ---
 
@@ -52,7 +52,7 @@ After deploying with Terraform and running the Smoke Test, verify the live state
    - **urban-aqi-ingestion-queue:** Shows available messages, `Visibility timeout = 180 seconds`, and **Dead-letter queue** pointing to urban-aqi-ingestion-dlq with `Maximum receives = 3`.
    - **urban-aqi-ingestion-dlq:** Shows **0** messages.
 
-![SQS Queues](/fcj-workshop-tempplate/images/2-Ingestion/07-sqs-queues.png)
+![SQS Queues](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/07-sqs-queues.png)
 
 2. Select urban-aqi-ingestion-queue → click **Send and receive messages → Poll for messages**, and open a message to inspect the JSON payload (city, partition, aqi_data, weather_data, source).
 
@@ -60,7 +60,7 @@ After deploying with Terraform and running the Smoke Test, verify the live state
 **Do NOT click Delete after Polling:** Inspect the message body and close the dialog without deleting it so the queued messages remain available for the downstream Silver ETL consumer (Member 2).
 {{% /notice %}}
 
-![SQS Sample Message](/fcj-workshop-tempplate/images/2-Ingestion/08-sqs-sample-message.png)
+![SQS Sample Message](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/08-sqs-sample-message.png)
 
 ---
 
@@ -69,7 +69,7 @@ After deploying with Terraform and running the Smoke Test, verify the live state
 1. Open **Amazon CloudWatch → Alarms → All alarms**.
 2. Inspect **urban-aqi-ingestion-dlq-alarm** and confirm its state is **OK** (threshold `ApproximateNumberOfMessagesVisible >= 1` for 1 datapoint within 5 minutes, missing data treated as notBreaching).
 
-![CloudWatch Alarm](/fcj-workshop-tempplate/images/2-Ingestion/09-cloudwatch-alarm.png)
+![CloudWatch Alarm](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/09-cloudwatch-alarm.png)
 
 ---
 

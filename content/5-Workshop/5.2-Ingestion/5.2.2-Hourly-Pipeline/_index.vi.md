@@ -110,9 +110,9 @@ Sau khi `terraform apply` hoàn tất, các outputs quan trọng sẽ hiển th�
 
 Cấu hình S3 Lifecycle Rule (bronze-to-glacier-90d) và SSM Parameter Store (`/urban-aqi/aqicn-api-key`) được khởi tạo tự động như sau:
 
-![S3 Lifecycle Glacier](/fcj-workshop-tempplate/images/2-Ingestion/02-s3-lifecycle-glacier.png)
+![S3 Lifecycle Glacier](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/02-s3-lifecycle-glacier.png)
 
-![SSM Parameter Store](/fcj-workshop-tempplate/images/2-Ingestion/03-ssm-parameter-store.png)
+![SSM Parameter Store](/fcj-workshop-tempplate/images/5-Workshop/5.2-Ingestion/03-ssm-parameter-store.png)
 
 ---
 
