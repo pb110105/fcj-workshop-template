@@ -52,4 +52,4 @@ Actual charges recorded in **AWS Billing and Cost Management** as of **December 
 ## 3. Live Production & Demo
 
 * **Live Public Web App:** <https://d3jno4jzd8ctqc.cloudfront.net>
-* **End-to-End Demo Video:** <https://youtu.be/l-N-rnUIaPk>
+* **End-to-End Demo Video:** <https://www.youtube.com/watch?v=l-N-rnUIaPk>
