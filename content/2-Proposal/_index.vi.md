@@ -1,6 +1,6 @@
 ---
 title: "Proposal"
-date: 2024-01-01
+date: 2026-12-16
 weight: 2
 chapter: false
 pre: " <b> 2. </b> "
@@ -23,7 +23,7 @@ Nền tảng triển khai kiến trúc **AWS Serverless Medallion Data Lakehouse
 * **Luồng dữ liệu lịch sử & Phân tích BI:** Dữ liệu lịch sử 2024–2026 từ OpenAQ và Open-Meteo được đưa lên tầng Bronze và xử lý sang tầng Silver. Hằng ngày lúc 00:15 (giờ Việt Nam), EventBridge kích hoạt Gold Lambda tổng hợp chỉ số ngày cho 5 thành phố vào tầng Gold. Amazon Athena (dùng Partition Projection để không tốn phí Glue Crawler) dựng vật lý **Gold Star Schema (5 bảng Dimension + 3 bảng Fact)**, làm nguồn cho Dashboard 2 trang trên Amazon QuickSight tự động làm mới lúc 00:45 mỗi đêm.
 
 #### Lợi ích & Hiệu quả đầu tư (ROI)
-Giải pháp loại bỏ hoàn toàn thao tác tổng hợp thủ công, tự động chặn dữ liệu bẩn ngay từ đầu vào và tách bạch lưu lượng web công khai khỏi truy vấn phân tích nặng. Nhờ tận dụng hạn mức miễn phí (Always Free) của AWS, **toàn bộ 11 dịch vụ hạ tầng lõi chỉ tốn $0.05 – $0.13/tháng** ($0.60 – $1.56/năm) tại Sydney; riêng Amazon QuickSight ($24.00/tháng cho Author) chỉ cần duy trì trong giai đoạn dựng biểu đồ và demo.
+Giải pháp loại bỏ hoàn toàn thao tác tổng hợp thủ công, tự động chặn dữ liệu bẩn ngay từ đầu vào và tách bạch lưu lượng web công khai khỏi truy vấn phân tích nặng. Nhờ tận dụng hạn mức miễn phí (Always Free) của AWS, **toàn bộ 12 dịch vụ hạ tầng lõi chỉ tốn $0.05 – $0.13/tháng** ($0.60 – $1.56/năm) tại Sydney; riêng Amazon QuickSight ($24.00/tháng cho Author) chỉ cần duy trì trong giai đoạn dựng biểu đồ và demo.
 
 ### 3. Kiến trúc giải pháp (Solution Architecture)
 Toàn bộ hệ thống vận hành tại vùng **ap-southeast-2 (Sydney)** và được tổ chức thành 3 khối rõ ràng:
@@ -31,9 +31,9 @@ Toàn bộ hệ thống vận hành tại vùng **ap-southeast-2 (Sydney)** và 
 2. **Lưu trữ Medallion, Phục vụ Web & Phân tích BI:** Amazon S3 (Bronze, Silver, Gold, Reports — kết hợp S3 Lifecycle chuyển lưu trữ lạnh Glacier cho dữ liệu cũ), Amazon DynamoDB, Query Lambda, API Gateway, CloudFront + S3 Static Web cho người dân; cùng Gold Lambda, Amazon Athena và Amazon QuickSight cho nhà phân tích.
 3. **Giám sát & Kiểm soát chi phí:** Amazon CloudWatch Dashboard (9 biểu đồ theo giờ Việt Nam, bố cục 3×3, kèm cảnh báo DLQ) và AWS Budgets.
 
-![Kiến trúc Serverless Urban AQI & Weather Data Lakehouse](/fcj-workshop-template/images/2-Proposal/aws-architecture.png)
+![Kiến trúc Serverless Urban AQI & Weather Data Lakehouse](/images/2-Proposal/aws-architecture.png)
 
-![Mô hình dữ liệu Gold Star Schema (5 Dim + 3 Fact)](/fcj-workshop-template/images/2-Proposal/gold-star-schema.png)
+![Mô hình dữ liệu Gold Star Schema (5 Dim + 3 Fact)](/images/2-Proposal/gold-star-schema.png)
 
 #### Các dịch vụ AWS sử dụng
 * **Amazon EventBridge Scheduler:** Kích hoạt Ingestion Lambda mỗi giờ và Gold Lambda hằng ngày lúc 00:15 giờ Việt Nam.
@@ -87,14 +87,14 @@ Toàn bộ số liệu được tính cho vùng **Asia Pacific (Sydney) — ap-s
 * **Amazon S3 (Standard):** **$0.03 – $0.08/tháng** (lưu trữ ~1 GB cho Bronze/Silver/Gold/Web và ~10.000 lượt PUT/GET; tài khoản mới được miễn phí 5 GB trong 12 tháng đầu).
 * **AWS Lambda (4 hàm):** **$0.00/tháng** (~10.000 lượt chạy và ~6.000 GB-giây/tháng; nằm gọn trong hạn mức Always Free gồm 1.000.000 lượt và 400.000 GB-giây/tháng).
 * **Amazon EventBridge Scheduler:** **$0.00/tháng** (750 lượt kích hoạt/tháng: 720 lượt giờ + 30 lượt ngày; Always Free miễn phí 14.000.000 lượt/tháng).
-* **Amazon SQS (Main + DLQ):** **$0.00/tháng** (~15.000 yêu cầu/tháng; Always Free miễn phí 1.000.000 yêu cầu/tháng).
+* **Amazon SQS (Main + DLQ):** **$0.00/tháng** (~150.000 – 250.000 yêu cầu/tháng gồm cả Lambda polling; Always Free miễn phí 1.000.000 yêu cầu/tháng).
 * **SSM Parameter Store & Amazon SNS:** **$0.00/tháng** (1 tham số Standard và dưới 50 email cảnh báo/tháng; đều thuộc hạn mức Always Free).
 * **Amazon DynamoDB (On-Demand):** **< $0.01/tháng** (dưới 10 MB lưu trữ, ~10.000 lượt đọc + 5.000 lượt ghi/tháng; miễn phí vĩnh viễn 25 GB lưu trữ, đơn giá On-Demand tại Sydney là $0.71/1M lượt ghi và $0.1425/1M lượt đọc).
 * **Amazon API Gateway (REST):** **$0.00 – $0.02/tháng** (~5.000 lượt gọi/tháng, không bật Cache; miễn phí 1M lượt/tháng trong 12 tháng đầu, sau đó $3.50/1M lượt).
 * **Amazon CloudFront (OAC):** **$0.00/tháng** (dưới 5 GB băng thông và dưới 50.000 lượt HTTPS/tháng; Always Free miễn phí 1 TB truyền tải và 10.000.000 lượt/tháng).
-* **Amazon Athena:** **$0.01 – $0.02/tháng** (~200 truy vấn/tháng, quét ~2–4 GB với đơn giá $5.00/TB; các lệnh DDL tạo bảng miễn phí).
+* **Amazon Athena:** **$0.01 – $0.02/tháng** (~200 truy vấn/tháng, ~2–4 GB tính phí theo mức tối thiểu 10 MB/truy vấn với đơn giá $5.00/TB; các lệnh DDL tạo bảng miễn phí).
 * **Amazon CloudWatch & AWS Budgets:** **$0.00/tháng** (1 Dashboard, 1 cảnh báo DLQ, nhật ký 7 ngày và 2 Budgets; nằm trong hạn mức Always Free).
-* **Tổng nhóm hạ tầng lõi (11 dịch vụ):** **$0.05 – $0.13/tháng** (**$0.60 – $1.56/12 tháng**).
+* **Tổng nhóm hạ tầng lõi (12 dịch vụ):** **$0.05 – $0.13/tháng** (**$0.60 – $1.56/12 tháng**).
 * **Amazon QuickSight / AWS Quick (BI):** **$24.00/tháng** (1 người dùng Author + 10 GB SPICE) hoặc **$40.00/tháng** (Author Pro có tính năng AI/Amazon Q).
 * **Tổng chi phí ước tính toàn hệ thống:** **$24.05 – $24.13/tháng** (nếu dùng Author) hoặc **$40.05 – $40.13/tháng** (nếu dùng Author Pro). Lưu ý rằng trong AWS Organization dùng chung, gói dùng thử 30 ngày của QuickSight chỉ áp dụng 1 lần cho tài khoản tổng (Payer Account), vì vậy cần hủy đăng ký (Unsubscribe) QuickSight ngay sau khi chấm điểm xong để dừng phát sinh phí hằng tháng.
 

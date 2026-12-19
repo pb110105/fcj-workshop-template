@@ -1,6 +1,6 @@
 ---
 title: "Proposal"
-date: 2024-01-01
+date: 2026-12-16
 weight: 2
 chapter: false
 pre: " <b> 2. </b> "
@@ -23,7 +23,7 @@ The platform uses a decoupled **AWS Serverless Medallion Data Lakehouse** organi
 * **Historical & BI Analytics Path:** Historical 2024–2026 datasets from OpenAQ and Open-Meteo are uploaded to S3 Bronze and processed into Silver. Every day at 00:15 (Vietnam time), EventBridge triggers the Gold Lambda to aggregate 5-city daily summaries into S3 Gold. Amazon Athena (using Partition Projection instead of paid Glue Crawlers) builds the physical **Gold Star Schema (5 Dimensions + 3 Facts)**, which feeds a 2-sheet Amazon QuickSight BI Dashboard refreshed automatically at 00:45 daily.
 
 #### Benefits and Return on Investment
-The system eliminates manual data collection, catches corrupted upstream data automatically, and separates public web traffic from analytical queries. Because almost all core workloads stay within AWS Always Free tiers, the **11 core infrastructure services cost only $0.05 – $0.13 per month** ($0.60 – $1.56 per year) in Sydney, while Amazon QuickSight ($24.00/month for Author) is only subscribed during active BI authoring and demo evaluation.
+The system eliminates manual data collection, catches corrupted upstream data automatically, and separates public web traffic from analytical queries. Because almost all core workloads stay within AWS Always Free tiers, the **12 core infrastructure services cost only $0.05 – $0.13 per month** ($0.60 – $1.56 per year) in Sydney, while Amazon QuickSight ($24.00/month for Author) is only subscribed during active BI authoring and demo evaluation.
 
 ### 3. Solution Architecture
 The architecture runs entirely in **ap-southeast-2 (Sydney)** and is divided into three clear parts:
@@ -31,9 +31,9 @@ The architecture runs entirely in **ap-southeast-2 (Sydney)** and is divided int
 2. **Medallion Storage, Web Serving & BI Analytics:** Amazon S3 (Bronze, Silver, Gold, Reports — with S3 Lifecycle archiving old data to Glacier), Amazon DynamoDB, Query Lambda, API Gateway, CloudFront + S3 Static Web for End Users, and Gold Lambda, Amazon Athena, and Amazon QuickSight for Analysts.
 3. **Monitoring & Cost Control:** Amazon CloudWatch Dashboard (9 panels in a 3×3 grid in Vietnam time, plus a DLQ Alarm) and AWS Budgets.
 
-![Serverless Urban AQI & Weather Data Lakehouse Architecture](/fcj-workshop-template/images/2-Proposal/aws-architecture.png)
+![Serverless Urban AQI & Weather Data Lakehouse Architecture](/images/2-Proposal/aws-architecture.png)
 
-![Gold Star Schema ERD (5 Dim + 3 Fact)](/fcj-workshop-template/images/2-Proposal/gold-star-schema.png)
+![Gold Star Schema ERD (5 Dim + 3 Fact)](/images/2-Proposal/gold-star-schema.png)
 
 #### AWS Services Used
 * **Amazon EventBridge Scheduler:** Runs the Ingestion Lambda every hour and the Gold Lambda every day at 00:15 VN time.
@@ -87,14 +87,14 @@ All estimates are calculated for **Asia Pacific (Sydney) — ap-southeast-2** us
 * **Amazon S3 (Standard):** **$0.03 – $0.08/month** (~1 GB storage across Bronze/Silver/Gold/Web and ~10,000 PUT/GET requests; 5 GB free in 12-month Free Tier for new accounts).
 * **AWS Lambda (4 functions):** **$0.00/month** (~10,000 invocations and ~6,000 GB-seconds/month; Always Free includes 1,000,000 requests and 400,000 GB-seconds/month).
 * **Amazon EventBridge Scheduler:** **$0.00/month** (750 triggers/month: 720 hourly + 30 daily; Always Free includes 14,000,000 triggers/month).
-* **Amazon SQS (Main + DLQ):** **$0.00/month** (~15,000 requests/month; Always Free includes 1,000,000 requests/month).
+* **Amazon SQS (Main + DLQ):** **$0.00/month** (~150,000 – 250,000 requests/month incl. Lambda polling; Always Free includes 1,000,000 requests/month).
 * **SSM Parameter Store & Amazon SNS:** **$0.00/month** (1 Standard parameter and < 50 alert emails/month; both within Always Free limits).
 * **Amazon DynamoDB (On-Demand):** **< $0.01/month** (< 10 MB storage, ~10,000 reads + 5,000 writes/month; 25 GB storage is Always Free, and Sydney On-Demand pricing is $0.71/1M writes and $0.1425/1M reads).
 * **Amazon API Gateway (REST):** **$0.00 – $0.02/month** (~5,000 requests/month without caching; 1M requests/month free in the first 12 months, otherwise $3.50/1M).
 * **Amazon CloudFront (OAC):** **$0.00/month** (< 5 GB transfer and < 50,000 HTTPS requests/month; Always Free includes 1 TB transfer and 10,000,000 requests/month).
-* **Amazon Athena:** **$0.01 – $0.02/month** (~200 queries/month scanning ~2–4 GB at $5.00/TB; DDL statements are free).
+* **Amazon Athena:** **$0.01 – $0.02/month** (~200 queries/month, ~2–4 GB billed at the 10 MB/query minimum and $5.00/TB; DDL statements are free).
 * **Amazon CloudWatch & AWS Budgets:** **$0.00/month** (1 dashboard, 1 DLQ alarm, 7-day logs, 2 budgets; Always Free includes 3 dashboards, 10 alarms, 5 GB logs, and 2 budgets).
-* **Core Infrastructure Subtotal (11 services):** **$0.05 – $0.13/month** (**$0.60 – $1.56/12 months**).
+* **Core Infrastructure Subtotal (12 services):** **$0.05 – $0.13/month** (**$0.60 – $1.56/12 months**).
 * **Amazon QuickSight / AWS Quick (BI):** **$24.00/month** (1 Author + 10 GB SPICE) or **$40.00/month** (Author Pro with AI/Amazon Q).
 * **Total Estimated Cost:** **$24.05 – $24.13/month** (with Author) or **$40.05 – $40.13/month** (with Author Pro). Note that in shared AWS Organizations, the 30-day QuickSight Free Trial applies only once per Payer Account, so QuickSight should be unsubscribed immediately after grading to stop recurring monthly charges.
 
